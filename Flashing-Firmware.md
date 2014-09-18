@@ -22,6 +22,7 @@ If you see the following error:
 
 Then you'll have to define where libusb lives, first:
 
+     $ export USB_CFLAGS="-I/usr/include/libusb-1.0"
      $ export USB_LIBS="-L/usr/lib/x86_64-linux-gnu -lusb-1.0"
      $ ./configure
 
