@@ -15,24 +15,16 @@ Download and install: http://www.libusb.org/
 
 If you are getting the following error:
 
-
 ```  Could not find a version that satisfies the requirement pyusb (from versions: 1.0.0a2, 1.0.0a2, 1.0.0a3, 1.0.0a3, 1.0.0b1)```
 
 Then use the --pre flag instead.. It tells pip to accept pre-release (alpha, beta) versions.
 
 ```$ sudo pip install --pre pyusb```
 
-## Install numpy
+## Install other python software
 
-```$ sudo apt-get install python-dev```
-```$ sudo pip install numpy```
-
-## Install pySerial
-
+```$ sudo apt-get install python-numpy```
 ```$ sudo pip install pySerial```
-
-## Install gtksourceview2
-
 ```$ sudo apt-get install python-gtksourceview2```
 
 ## and then...
