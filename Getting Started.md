@@ -7,9 +7,12 @@ Note: Tested on Mint 13
 
      $ sudo apt-get install libusb-1.0-0 libusb-1.0-0-dev 
 
-## Install PyUSB
+## Install Python PIP
 
      $ sudo apt-get install python-pip
+
+## Install PyUSB
+
      $ sudo pip install pyusb
 
 If you are getting the following error:
@@ -20,12 +23,43 @@ Then use the --pre flag instead.. It tells pip to accept pre-release (alpha, bet
 
      $ sudo pip install --pre pyusb
 
-# Install other requried Python software
+## Install numpy
 
      $ sudo apt-get install python-numpy
-     $ sudo pip install pySerial
+
+## Install pySerial
+
+     $ sudo apt-get install python-serial
+
+## Install gtksourceview2
+
      $ sudo apt-get install python-gtksourceview2
 
-# and then...
+## Install dfu-util
 
-What do you get when you cross between an elephant and a rhino?
+Download the source gzip tarball, version 0.8 or higher, from [dfu-util.gnumonks.org](http://dfu-util.gnumonks.org/) then
+
+     $ tar zxvf dfu-util-0.8.tar.gz
+     $ cd dfu-util-0.8
+     $ ./configure
+     $ make
+     $ sudo make install
+
+## Install udev rules
+
+To set permissions when the OpenMV Cam is plugged in, you'll have to install the udev rules file found in the ```udev``` subdirectory of the openmv directory.
+
+     $ cd udev
+     $ sudo cp 50-openmv.rules /etc/udev/rules.d/
+
+The changes won't take effect until you've unplugged the OpenMV Cam from USB and plugged it back in again.
+
+# Windows
+
+TBD.
+
+     $ sudo pip install pySerial
+
+# MacOS X
+
+TBD.
