@@ -2,15 +2,33 @@ You'll need to install some software on your computer before you can flash your 
 
 # Linux
 
-## Install dfu-utils
+## Install libusb
 
-You can install from distribution provided the dfu-util version supports DFU 1.1 (version 0.7+)
+If you haven't yet, install libusb:
 
-     $ sudo apt-get install dfu-util
+     $ sudo apt-get install libusb-1.0-0
 
-Otherwise, download from [dfu-util.gnumonks.org](http://dfu-util.gnumonks.org/), run ```./configure && sudo make install```. If you see the following error, I have no idea what to do yet. :)
+## Install dfu-util
+
+Download the source gzip tarball, version 0.8 or higher, from [dfu-util.gnumonks.org](http://dfu-util.gnumonks.org/) then
+
+     $ tar zxvf dfu-util-0.8.tar.gz
+     $ cd dfu-util-0.8
+     $ ./configure
+
+If you see the following error:
 
      configure: error: *** Required libusb-1.0 >= 1.0.0 not installed ***
+
+Then you'll have to define where libusb lives, first:
+
+     $ export USB_LIBS="-L/usr/lib/x86_64-linux-gnu -lusb-1.0"
+     $ ./configure
+
+Continue with the installation
+
+     $ make
+     $ sudo make install
 
 ## Flashing the Camera
 
