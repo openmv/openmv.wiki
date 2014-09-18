@@ -15,24 +15,23 @@ Download the source gzip tarball, version 0.8 or higher, from [dfu-util.gnumonks
      $ tar zxvf dfu-util-0.8.tar.gz
      $ cd dfu-util-0.8
      $ ./configure
-
-If you see the following error:
-
-     configure: error: *** Required libusb-1.0 >= 1.0.0 not installed ***
-
-Then you'll have to define where libusb lives, first:
-
-     $ export USB_CFLAGS="-I/usr/include/libusb-1.0"
-     $ export USB_LIBS="-L/usr/lib/x86_64-linux-gnu -lusb-1.0"
-     $ ./configure
-
-Continue with the installation
-
      $ make
      $ sudo make install
 
+## Install udev rules
+
+To set permissions when the OpenMV Cam is plugged in, you'll have to install the udev rules file found in the ```udev``` subdirectory of the openmv directory.
+
+     $ cd udev
+     $ sudo cp 50-openmv.rules /etc/udev/rules.d/
+
+The changes won't take effect until you've unplugged the OpenMV Cam from USB and plugged it back in again.
+
 ## Flashing the Camera
 
-To flash the OpenMV Cam, unplug it from USB, hold down BOOT button, plug back in, then run:
+To flash the OpenMV Cam, unplug it from USB, hold down BOOT button, plug back in, then issue these commands:
 
-    dfu-util -d 0483:df11 -c 1 -i 0 -a 0 -s 0x08000000 -D filename
+     $ cd src
+     $ make flash
+
+If you see the following error it may be a permissions problem. 
