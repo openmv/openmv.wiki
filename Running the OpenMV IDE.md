@@ -2,7 +2,7 @@ Before you can run openmv-ide.py for the first time, you'll need to install some
 
 # Linux Debian, Ubuntu, Mint
 
-     $ sudo apt-get install libusb-1.0-0
+     $ sudo apt-get install libusb-1.0-0 libusb-1.0-0-dev 
 
 # Install PyUSB
 
