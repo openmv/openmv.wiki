@@ -1,4 +1,6 @@
-# Flashing Firmware
+You'll need to install some software on your computer before you can flash your OpenMV Cam.
+
+# Linux
 
 ## Install dfu-utils
 
@@ -10,6 +12,8 @@ Otherwise, download from [dfu-util.gnumonks.org](http://dfu-util.gnumonks.org/),
 
      configure: error: *** Required libusb-1.0 >= 1.0.0 not installed ***
 
-## Install ARM toolchain
+## Flashing the Camera
 
-## Install an IDE
+To flash the OpenMV Cam, unplug it from USB, hold down BOOT button, plug back in, then run:
+
+    dfu-util -d 0483:df11 -c 1 -i 0 -a 0 -s 0x08000000 -D _firmware_
