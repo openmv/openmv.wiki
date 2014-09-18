@@ -1,4 +1,4 @@
-# Installing the Python OpenMV-IDE
+# Running OpenMV-IDE
 
 ## Linux Debian, Ubuntu, Mint
 
