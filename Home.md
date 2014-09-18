@@ -31,8 +31,12 @@ Then use the --pre flag instead.. It tells pip to accept pre-release (alpha, bet
 
 ## and then...
 
-## Flashing Firmware
+# Flashing Firmware
 
-# Install dfu-utils
+## Install dfu-utils
 
      $ sudo apt-get install dfu-util
+
+## Install ARM toolchain
+
+## Install an IDE
