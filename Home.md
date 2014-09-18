@@ -22,10 +22,9 @@ Then use the --pre flag instead.. It tells pip to accept pre-release (alpha, bet
 ```$ sudo pip install --pre pyusb```
 
 ## Install other python software
-`
-$ sudo apt-get install python-numpy
-$ sudo pip install pySerial
-$ sudo apt-get install python-gtksourceview2
-`
+
+     $ sudo apt-get install python-numpy
+     $ sudo pip install pySerial
+     $ sudo apt-get install python-gtksourceview2
 
 ## and then...
