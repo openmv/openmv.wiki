@@ -6,7 +6,7 @@ You'll need to install some software on your computer before you can flash your 
 
 If you haven't yet, install libusb:
 
-     $ sudo apt-get install libusb-1.0-0
+     $ sudo apt-get install libusb-1.0-0 libusb-1.0-0-dev 
 
 ## Install dfu-util
 
