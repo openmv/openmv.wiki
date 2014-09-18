@@ -20,4 +20,8 @@ Use the --pre flag if you are getting the following error. It tells pip to accep
 
 ```$ sudo pip install pySerial```
 
+## Install gtksourceview2
+
+```$ sudo apt-get install python-gtksourceview2```
+
 ## and then...
