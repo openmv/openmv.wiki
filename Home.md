@@ -1,4 +1,5 @@
-# Running OpenMV-IDE
+# Running OpenMV IDE
+Before you can run openmv-ide.py for the first time, you'll need to install some additional software.
 
 ## Linux Debian, Ubuntu, Mint
 
