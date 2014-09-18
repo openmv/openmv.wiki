@@ -1,4 +1,4 @@
 # Table of Contents
 
-* [[Running the OpenMV IDE|OpenMVIDE]]
-* [[Flashing Firmware|Firmware]]
+* [[Running the OpenMV IDE]]
+* [[Flashing Firmware]]
