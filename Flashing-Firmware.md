@@ -16,4 +16,4 @@ Otherwise, download from [dfu-util.gnumonks.org](http://dfu-util.gnumonks.org/),
 
 To flash the OpenMV Cam, unplug it from USB, hold down BOOT button, plug back in, then run:
 
-    dfu-util -d 0483:df11 -c 1 -i 0 -a 0 -s 0x08000000 -D _firmware_
+    dfu-util -d 0483:df11 -c 1 -i 0 -a 0 -s 0x08000000 -D filename
