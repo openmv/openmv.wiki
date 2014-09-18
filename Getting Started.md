@@ -1,10 +1,13 @@
-Before you can run openmv-ide.py for the first time, you'll need to install some additional software.
+You'll need to install a variety of software before you can get started with OpenMV Cam.
 
 # Linux Debian, Ubuntu, Mint
+Note: Tested on Mint 13
+
+## Install libusb
 
      $ sudo apt-get install libusb-1.0-0 libusb-1.0-0-dev 
 
-# Install PyUSB
+## Install PyUSB
 
      $ sudo apt-get install python-pip
      $ sudo pip install pyusb
