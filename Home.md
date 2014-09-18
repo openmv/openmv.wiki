@@ -2,7 +2,7 @@
 
 ## Install libusb
 
-### For Linux
+### For Linux (Debian, Ubuntu, Mint)
 ```$ sudo apt-get install libusb-1.0-0```
 
 ### For Everything else
