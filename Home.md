@@ -1,5 +1,7 @@
 # Installing the Python OpenMV-IDE
 
+## Install device driver
+
 ## Install libusb
 
 ### For Linux (Debian, Ubuntu, Mint)
@@ -21,10 +23,16 @@ Then use the --pre flag instead.. It tells pip to accept pre-release (alpha, bet
 
      $ sudo pip install --pre pyusb
 
-## Install other python software
+## Install other requried Python software
 
      $ sudo apt-get install python-numpy
      $ sudo pip install pySerial
      $ sudo apt-get install python-gtksourceview2
 
 ## and then...
+
+## Flashing Firmware
+
+# Install dfu-utils
+
+     $ sudo apt-get install dfu-util
