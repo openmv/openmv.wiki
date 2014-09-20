@@ -2,3 +2,4 @@
 
 * [[Getting Started]]
 * [[Flashing Firmware]]
+* [[LED Error Codes]]-
