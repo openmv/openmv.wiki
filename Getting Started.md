@@ -6,18 +6,18 @@ Plug in the camera into your computer's USB. If everything is ok, you should see
 
 You'll need to install a variety of software before you can get started with OpenMV Cam.
 
-# Linux Debian, Ubuntu, Mint
+## Linux Debian, Ubuntu, Mint
 Note: Tested on Mint 13
 
-## Install libusb
+### Install libusb
 
      $ sudo apt-get install libusb-1.0-0 libusb-1.0-0-dev 
 
-## Install Python PIP
+### Install Python PIP
 
      $ sudo apt-get install python-pip
 
-## Install PyUSB
+### Install PyUSB
 
      $ sudo pip install pyusb
 
@@ -29,19 +29,19 @@ Then use the --pre flag instead.. It tells pip to accept pre-release (alpha, bet
 
      $ sudo pip install --pre pyusb
 
-## Install numpy
+### Install numpy
 
      $ sudo apt-get install python-numpy
 
-## Install pySerial
+### Install pySerial
 
      $ sudo apt-get install python-serial
 
-## Install gtksourceview2
+### Install gtksourceview2
 
      $ sudo apt-get install python-gtksourceview2
 
-## Install dfu-util
+### Install dfu-util
 
 Download the source gzip tarball, version 0.8 or higher, from [dfu-util.gnumonks.org](http://dfu-util.gnumonks.org/) then
 
@@ -51,7 +51,7 @@ Download the source gzip tarball, version 0.8 or higher, from [dfu-util.gnumonks
      $ make
      $ sudo make install
 
-## Install udev rules
+### Install udev rules
 
 To set permissions when the OpenMV Cam is plugged in, you'll have to install the udev rules file found in the ```udev``` subdirectory of the openmv directory.
 
@@ -60,12 +60,12 @@ To set permissions when the OpenMV Cam is plugged in, you'll have to install the
 
 The changes won't take effect until you've unplugged the OpenMV Cam from USB and plugged it back in again.
 
-# Windows
+## Windows
 
 TBD.
 
      $ sudo pip install pySerial
 
-# MacOS X
+## MacOS X
 
 TBD.
