@@ -1,8 +1,6 @@
 Before you can flash the camera, be sure to follow the [[Getting Started]] guide to install the necessary software.
 
-To flash the OpenMV Cam:
-
-* Get a copy of the OpenMV repository and store in openmv
+Next obtain a copy of the OpenMV Cam repository. For example:
 
       $ git clone https://github.com/iabdalkader/openmv
 
