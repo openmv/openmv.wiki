@@ -81,7 +81,13 @@ Note: tested on Mac OS X Mavericks (10.9)
 
 [[http://macpkg.sourceforge.net/]]
 
+     $ sudo port install py27-pygtk
 
-
+Error: Failed to install gtk2
+Please see the log file for port gtk2 for details:
+    /opt/local/var/macports/logs/_opt_local_var_macports_sources_rsync.macports.org_release_tarballs_ports_gnome_gtk2/gtk2/main.log
+Error: The following dependencies were not installed: gtk2 libglade2 py27-cairo py27-gobject py27-numpy fftw-3 py27-cython cython_select py27-nose nosetests_select
+To report a bug, follow the instructions in the guide:
+    http://guide.macports.org/#project.tickets
 
 TBD.
