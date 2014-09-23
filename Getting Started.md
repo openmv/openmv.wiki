@@ -4,7 +4,7 @@ Plug in the camera into your computer's USB. If everything is ok, you should see
 
 # Getting Ready to Write Scripts
 
-You'll need to install a variety of software before you can get started with OpenMV Cam.
+You'll need to install a variety of software before you can get started with OpenMV Cam IDE.
 
 ## Linux Debian, Ubuntu, Mint
 Note: Tested on Mint 13
@@ -69,5 +69,14 @@ TBD.
      $ sudo pip install pySerial
 
 ## MacOS X
+Note: tested on Mac OS X Mavericks (10.9)
+
+### Install MacPorts or homebrew
+
+[[https://www.macports.org/install.php installation]]
+
+[[http://brew.sh/ instructions]
+
+### Install pygtk
 
 TBD.
