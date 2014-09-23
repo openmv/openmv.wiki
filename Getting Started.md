@@ -79,4 +79,9 @@ Note: tested on Mac OS X Mavericks (10.9)
 
 ### Install pygtk
 
+[[http://macpkg.sourceforge.net/]]
+
+
+
+
 TBD.
