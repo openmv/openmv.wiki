@@ -11,7 +11,12 @@ If you already cloned the repo without the --recursive flag, then do this:
      $ rm -rf src/micropython
      $ git submodule update --init --recursive
 
-If you are getting a permission denied when attempting the above, you might try [[generating SSH keys and associating with your GitHub account|https://help.github.com/articles/generating-ssh-keys]]
+When attempting the above, if you are getting this error:
+
+     Permission denied (publickey).
+     fatal: The remote end hung up unexpectedly
+
+try [[generating SSH keys and associating with your GitHub account|https://help.github.com/articles/generating-ssh-keys]]
 
 # Getting Ready to Write Scripts
 
