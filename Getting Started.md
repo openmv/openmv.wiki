@@ -2,6 +2,15 @@
 
 Plug in the camera into your computer's USB. If everything is ok, you should see the LED blinking a blue heartbeat.  If you don't see that, contact us on the openmvcam Google group.
 
+# Getting the openmv Software
+
+     $ git clone --recursive https://github.com/iabdalkader/openmv.git
+
+If you already cloned the repo without the --recursive flag, then do this:
+
+     $ rm -rf src/micropython
+     $ git submodule update --init --recursive
+
 # Getting Ready to Write Scripts
 
 You'll need to install a variety of software before you can get started with OpenMV Cam IDE.
