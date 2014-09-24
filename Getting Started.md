@@ -11,6 +11,8 @@ If you already cloned the repo without the --recursive flag, then do this:
      $ rm -rf src/micropython
      $ git submodule update --init --recursive
 
+If you are getting a permission denied when attempting the above, you might try [[https://help.github.com/articles/generating-ssh-keys Generating SSH keys and associating with your GitHub account]]
+
 # Getting Ready to Write Scripts
 
 You'll need to install a variety of software before you can get started with OpenMV Cam IDE.
