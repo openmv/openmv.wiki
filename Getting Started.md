@@ -68,7 +68,7 @@ TBD.
 
      $ sudo pip install pySerial
 
-## MacOS X
+## MacOS X - Under construction
 Note: tested on Mac OS X Mavericks (10.9)
 
 ### Install MacPorts or homebrew
@@ -81,7 +81,9 @@ Note: tested on Mac OS X Mavericks (10.9)
 
 [[http://macpkg.sourceforge.net/]]
 
+     $ sudo port install gtk2
      $ sudo port install py27-pygtk
+     $ sudo port install vte
 
 Error: Failed to install gtk2
 Please see the log file for port gtk2 for details:
