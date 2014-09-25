@@ -12,6 +12,7 @@ Python with Brew: [[http://docs.python-guide.org/en/latest/starting/install/osx/
 You'll first need to install XQuartz from: [[https://xquartz.macosforge.org]]
 
 Then
+
      % sudo brew install vte
 
 ### MacPorts
