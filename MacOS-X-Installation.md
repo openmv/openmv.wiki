@@ -5,7 +5,7 @@ Note: tested on Mac OS X Mavericks (10.9)
 
 [[https://www.macports.org/install.php installation]]
 
-[[http://brew.sh/ instructions]
+[[instructions|http://brew.sh/]
 
 [[Install Python with MacPorts|http://truongtx.me/2014/02/25/mac-os-install-python-pip-virtualenv-using-macports/]]
 ### Install pygtk
