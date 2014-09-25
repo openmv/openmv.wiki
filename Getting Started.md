@@ -18,7 +18,7 @@ When attempting the above, if you are getting this error:
 
 try [[generating SSH keys and associating with your GitHub account|https://help.github.com/articles/generating-ssh-keys]]
 
-# Installing Software
+# Installing Additional Software
 
 You'll need to install a variety of software before you can get started with OpenMV Cam IDE.
 
@@ -26,15 +26,9 @@ You'll need to install a variety of software before you can get started with Ope
 * [[Windows Installation]]
 * [[MacOS X Installation]]
 
+## Running Examples
 
-## Windows
-
-TBD.
-
-     $ sudo pip install pySerial
-
-## MacOS X - Under construction
-Note: tested on Mac OS X Mavericks (10.9)
+Next you'll probably want to try running the script [[Examples]].
 
 ### Install MacPorts or homebrew
 
