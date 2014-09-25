@@ -1,4 +1,8 @@
-## Windows - Under Construction
+# Windows - Under Construction
+
+## Install Python 2.7
+
+Install Python 2.7 from: [[https://www.python.org/downloads/]]
 
      $ sudo pip install pySerial
 
