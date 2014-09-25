@@ -26,6 +26,6 @@ You'll need to install a variety of software before you can get started with Ope
 * [[Windows Installation]]
 * [[MacOS X Installation]]
 
-## Running Examples
+## Next: Examples
 
 Next you'll probably want to try running the script [[Examples]].
