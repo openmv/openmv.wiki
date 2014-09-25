@@ -56,4 +56,4 @@ The changes won't take effect until you've unplugged the OpenMV Cam from USB and
 
 ## Next: Examples
 
-You'll probably want to try the [[Examples]] next.
+Next you'll probably want to try running the script [[Examples]].
