@@ -1,11 +1,18 @@
-## MacOS X - Under construction
+# MacOS X - Under construction
 Note: tested on Mac OS X Mavericks (10.9)
 
-### Homebrew
+## Homebrew
 
 Brew instructions: [[http://brew.sh/]]
 
 Python with Brew: [[http://docs.python-guide.org/en/latest/starting/install/osx/]]
+
+## vte
+
+You'll first need to install XQuartz from: [[https://xquartz.macosforge.org]]
+
+Then
+     % sudo brew install vte
 
 ### MacPorts
 
