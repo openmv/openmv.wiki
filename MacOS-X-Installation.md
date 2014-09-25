@@ -27,3 +27,7 @@ To report a bug, follow the instructions in the guide:
     http://guide.macports.org/#project.tickets
 
 TBD.
+
+## Next: Examples
+
+Next you'll probably want to try running the script [[Examples]].
