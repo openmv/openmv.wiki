@@ -53,3 +53,7 @@ To set permissions when the OpenMV Cam is plugged in, you'll have to install the
      $ sudo udevadm control --reload-rules
 
 The changes won't take effect until you've unplugged the OpenMV Cam from USB and plugged it back in again.
+
+## Next: Examples
+
+You'll probably want to try the [[Examples]] next.
