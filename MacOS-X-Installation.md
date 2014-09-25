@@ -1,15 +1,18 @@
 ## MacOS X - Under construction
 Note: tested on Mac OS X Mavericks (10.9)
 
-### Install MacPorts or homebrew
+### Homebrew
 
-MacPorts instructions: [[https://www.macports.org/install.php installation]]
-
-Brew instructions: [[http://brew.sh/]
+Brew instructions: [[http://brew.sh/]]
 
 Python with Brew: [[http://docs.python-guide.org/en/latest/starting/install/osx/]]
 
+### MacPorts
+
+MacPorts instructions: [[https://www.macports.org/install.php installation]]
+
 [[Install Python with MacPorts|http://truongtx.me/2014/02/25/mac-os-install-python-pip-virtualenv-using-macports/]]
+
 ### Install pygtk
 
      % port uninstall -fb gobject-introspection py27-gobject
