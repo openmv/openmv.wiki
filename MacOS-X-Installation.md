@@ -7,6 +7,8 @@ MacPorts instructions: [[https://www.macports.org/install.php installation]]
 
 Brew instructions: [[http://brew.sh/]
 
+Python with Brew: [[http://docs.python-guide.org/en/latest/starting/install/osx/]]
+
 [[Install Python with MacPorts|http://truongtx.me/2014/02/25/mac-os-install-python-pip-virtualenv-using-macports/]]
 ### Install pygtk
 
