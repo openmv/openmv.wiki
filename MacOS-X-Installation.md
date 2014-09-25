@@ -3,9 +3,7 @@ Note: tested on Mac OS X Mavericks (10.9)
 
 ## Homebrew
 
-Brew instructions: [[http://brew.sh/]]
-
-Python with Brew: [[http://docs.python-guide.org/en/latest/starting/install/osx/]]
+Install python with homebrew: [[http://docs.python-guide.org/en/latest/starting/install/osx/]]
 
 ## vte
 
