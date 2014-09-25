@@ -93,6 +93,7 @@ Note: tested on Mac OS X Mavericks (10.9)
 
 [[http://brew.sh/ instructions]
 
+[[Install Python with MacPorts|http://truongtx.me/2014/02/25/mac-os-install-python-pip-virtualenv-using-macports/]]
 ### Install pygtk
 
 [[http://macpkg.sourceforge.net/]]
