@@ -96,11 +96,14 @@ Note: tested on Mac OS X Mavericks (10.9)
 [[Install Python with MacPorts|http://truongtx.me/2014/02/25/mac-os-install-python-pip-virtualenv-using-macports/]]
 ### Install pygtk
 
+     % port uninstall -fb gobject-introspection py27-gobject
+     % sudo port install gobject-introspection
+     % sudo port install py27-gobject
 [[http://macpkg.sourceforge.net/]]
 
-     $ sudo port install gtk2
-     $ sudo port install py27-pygtk
-     $ sudo port install vte
+     % sudo port install gtk2
+     % sudo port install py27-pygtk
+     % sudo port install vte
 
 Error: Failed to install gtk2
 Please see the log file for port gtk2 for details:
