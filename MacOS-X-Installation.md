@@ -3,9 +3,9 @@ Note: tested on Mac OS X Mavericks (10.9)
 
 ### Install MacPorts or homebrew
 
-[[https://www.macports.org/install.php installation]]
+MacPorts instructions: [[https://www.macports.org/install.php installation]]
 
-[[instructions|http://brew.sh/]
+Brew instructions: [[http://brew.sh/]
 
 [[Install Python with MacPorts|http://truongtx.me/2014/02/25/mac-os-install-python-pip-virtualenv-using-macports/]]
 ### Install pygtk
