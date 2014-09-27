@@ -1,16 +1,14 @@
-Before you can flash the camera, be sure to follow the [[Getting Started]] guide to install the necessary software.
+Before you can flash the camera, be sure to follow the [[Getting Started]] guide to install the necessary software on your desktop/laptop.
 
 Next obtain a copy of the OpenMV Cam repository. For example:
 
       $ git clone https://github.com/iabdalkader/openmv
 
-The official binary is in openmv/bin. First, on the Debug header, connect "BOT" (BOOT0) on the Debug header with VCC and press the RESET button. You can verify the board is in DFU mode by running lsusb and looking for the following:
+The official binary is in openmv/bin.
 
-      $ lsusb
-      ...
-      Bus 006 Device 117: ID 0483:df11 SGS Thomson Microelectronics STM Device in DFU Mode
+Launch the openmv-ide.py in openmv/usr. To flash new firmware:
 
-Then, flash the official binary by changing your directory to bin and running make:
-
-      $ cd openmv/bin
-      $ make flash
+  * Click the connect button to connect to the camera
+  * Click the up arrow button to flash new firmware
+  * Select the binary from the file open dialog and click ok
+  * After about a minute, the flashing will complete and the board will reset.
