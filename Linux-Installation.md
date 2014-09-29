@@ -25,6 +25,10 @@ Then use the --pre flag instead.. It tells pip to accept pre-release (alpha, bet
 
      $ sudo apt-get install python-numpy
 
+### Install vte
+
+     $ sudo apt-get install python-vte
+
 ### Install pySerial
 
      $ sudo apt-get install python-serial
