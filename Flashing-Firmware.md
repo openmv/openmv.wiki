@@ -1,12 +1,14 @@
 Before you can flash the camera, be sure to follow the [[Getting Started]] guide to install the necessary software on your desktop/laptop.
 
-# Flashing From The IDE
+# Get the Software
 
-Next obtain a copy of the OpenMV Cam repository. For example:
+Obtain a copy of the OpenMV Cam repository. For example:
 
       $ git clone https://github.com/iabdalkader/openmv
 
 The official binary is in openmv/bin.
+
+# Flashing From The IDE
 
 Launch the openmv-ide.py in openmv/usr. To flash new firmware:
 
