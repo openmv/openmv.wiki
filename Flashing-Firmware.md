@@ -6,7 +6,7 @@ Obtain a copy of the OpenMV Cam repository. For example:
 
       $ git clone https://github.com/iabdalkader/openmv
 
-The official binary is in openmv/bin.
+The official binary is in openmv/bin.  Now you can either flash from the IDE, or flash manually.
 
 # Flashing From The IDE
 
