@@ -10,6 +10,8 @@ The official binary is in openmv/bin.  Now you can either flash from the IDE, or
 
 # Flashing From The IDE
 
+If you want to flash the board using the OpenMV IDE, use these directions.
+
 Launch the openmv-ide.py in openmv/usr. To flash new firmware:
 
   * Click the connect button to connect to the camera
@@ -17,7 +19,11 @@ Launch the openmv-ide.py in openmv/usr. To flash new firmware:
   * Select the binary from the file open dialog and click ok
   * After about a minute, the flashing will complete and the board will reset.
 
+And you're done!
+
 # Manually Flashing
+
+If you want to flash the board manually instead of through the IDE follow these directions.
 
 Plug in the device to USB.  While jumpering BOT (BOOT0) and VCC on the Debug header, press the reset button on the front of the camera.
 
