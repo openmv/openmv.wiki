@@ -29,7 +29,7 @@ Then download and install libusb-win32 from: [[http://sourceforge.net/projects/l
 
 ## Get the Software With Git
 
-Go to the main repository. 
+Go to the main repository [[https://github.com/iabdalkader/openmv]] and click the _Clone In Desktop_ button.
 
 ## Install STM32 VCP Driver
 
@@ -38,7 +38,11 @@ Download and install the STM32 Virtual Com Port driver from: [[http://www.st.com
 
 ## Running the IDE
 
-If you have Python in your path, you can right click the ```openmv-ide.py``` file in ```openmv\usr\``` and select ```Open with...``` and then select Python and check the box that tells Windows to always use Python to open this file type. After that you can double-click the openmv-ide.py file.
+Right click the ```openmv-ide.py``` file in ```openmv\usr\``` and select ```Open with...``` and then select Python and check the box that tells Windows to always use Python to open this file type. After that you can double-click the ```openmv-ide.py``` file.
+
+If you don't see Python listed, check your path and installation.
+
+You can also run from the command shell (cmd.exe).  Just run ```python openmv-ide.py```
 
 ## Next: Examples
 
