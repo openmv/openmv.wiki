@@ -2,13 +2,16 @@
 
 ## Install Python 2.7
 
-Install Python 2.7 from: [[https://www.python.org/downloads/]]. Be sure to get the appropriate 32-bit or 64-bit version for your computer.
+Two important notes before you install Python 2.7 from: [[https://www.python.org/downloads/]].
 
-You may also find this guide useful for installing pip: [[http://docs.python-guide.org/en/latest/starting/install/win/]]
+* Be sure to get the appropriate 32-bit or 64-bit version for your computer.
+* Manually choose to install Python on your path when selecting components to install.
+
+Now go ahead and download and install Python. You may also find this guide useful for installing pip: [[http://docs.python-guide.org/en/latest/starting/install/win/]]
 
 ## Install Numpy, Pillow, and PySerial
 
-You can download Python 2.7, x64 or x86 binary installers for these packages (and many more) here: [[http://www.lfd.uci.edu/~gohlke/pythonlibs/]]
+Download Python 2.7, x64 or x86 binary installers for these packages here: [[http://www.lfd.uci.edu/~gohlke/pythonlibs/]]
 
 ## Install PyUSB and libusb
 
@@ -23,6 +26,19 @@ Then download and install libusb-win32 from: [[http://sourceforge.net/projects/l
 ## Install Git for Windows
 
 [[https://windows.github.com]]
+
+## Get the Software With Git
+
+Go to the main repository. 
+
+## Install STM32 VCP Driver
+
+Download and install the STM32 Virtual Com Port driver from: [[http://www.st.com/web/en/catalog/tools/PF257938
+]]
+
+## Running the IDE
+
+If you have Python in your path, you can right click the ```openmv-ide.py``` file in ```openmv\usr\``` and select ```Open with...``` and then select Python and check the box that tells Windows to always use Python to open this file type. After that you can double-click the openmv-ide.py file.
 
 ## Next: Examples
 
