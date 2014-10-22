@@ -21,10 +21,6 @@ Then use the --pre flag instead.. It tells pip to accept pre-release (alpha, bet
 
      $ sudo pip install --pre pyusb
 
-### Install numpy
-
-     $ sudo apt-get install python-numpy
-
 ### Install vte
 
      $ sudo apt-get install python-vte
@@ -36,17 +32,6 @@ Then use the --pre flag instead.. It tells pip to accept pre-release (alpha, bet
 ### Install gtksourceview2
 
      $ sudo apt-get install python-gtksourceview2
-
-### Install dfu-util
-
-Download the source gzip tarball, version 0.8 or higher, from [dfu-util.gnumonks.org](http://dfu-util.gnumonks.org/) then
-
-     $ wget http://dfu-util.gnumonks.org/releases/dfu-util-0.8.tar.gz
-     $ tar zxvf dfu-util-0.8.tar.gz
-     $ cd dfu-util-0.8
-     $ ./configure
-     $ make
-     $ sudo make install
 
 ### Install udev rules
 
