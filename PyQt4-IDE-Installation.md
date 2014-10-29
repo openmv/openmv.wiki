@@ -27,9 +27,17 @@ $ sudo pip install --pre pyusb
 # MacOS X
 (tested on Mavericks)
 
-Install homebrew and Python: 
-http://docs.python-guide.org/en/latest/starting/install/osx/
+Install homebrew with this command:
+```
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+The script will explain what changes it will make and prompt you before the installation begins. Once you’ve installed Homebrew, insert the Homebrew directory at the top of your PATH environment variable. You can do this by adding the following line at the bottom of your ~/.profile file
 
+```export PATH=/usr/local/bin:/usr/local/sbin:$PATH```
+
+(Instructions excerpted from [this guide](http://docs.python-guide.org/en/latest/starting/install/osx/))
+
+Now install Python, modules, and libraries:
 ```
 % brew install python
 % brew install pyqt
@@ -37,12 +45,13 @@ http://docs.python-guide.org/en/latest/starting/install/osx/
 % pip install --pre pyusb
 % pip install numpy
 ```
+
 # Windows
 (not fully tested yet)
 
 Install the latest Python 2.7: https://www.python.org/downloads/.
 
-Install Numpy, Pillow, and PySerial in binary form from: http://www.lfd.uci.edu/~gohlke/pythonlibs/
+Install Numpy and pySerial in binary form from: http://www.lfd.uci.edu/~gohlke/pythonlibs/
 
 Download the latest version of PyUSB from: http://sourceforge.net/projects/pyusb/files/. Then, unzip the file. Finally, from the command line, run:
 ```     c:\python27\python.exe setup.py install```
