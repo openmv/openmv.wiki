@@ -31,13 +31,15 @@ Install homebrew with this command:
 ```
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
-The script will explain what changes it will make and prompt you before the installation begins. Once you’ve installed Homebrew, insert the Homebrew directory at the top of your PATH environment variable. You can do this by adding the following line at the bottom of your ~/.profile file
+The script will explain what changes it will make and prompt you before the installation begins. 
+
+Once you’ve installed Homebrew, insert the Homebrew directory at the beginning of your PATH environment variable. You can do this by adding the following line at the bottom of your ~/.profile file:
 
 ```export PATH=/usr/local/bin:/usr/local/sbin:$PATH```
 
 (Instructions excerpted from [this guide](http://docs.python-guide.org/en/latest/starting/install/osx/))
 
-Now install Python, modules, and libraries:
+Next, install Python, modules, and libraries:
 ```
 % brew install python
 % brew install pyqt
