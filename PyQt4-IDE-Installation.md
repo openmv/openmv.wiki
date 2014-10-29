@@ -14,18 +14,21 @@ You also need:
 
 The following commands will install the above modules on Debian, Ubuntu, Mint, etc.:
 ```
-   $ sudo apt-get install python-2.7 pip python-qt4 python-pip python-numpy python-serial
-   $ sudo apt-get install libusb-1.0-0 libusb-1.0-0-dev 
-   $ sudo pip install pyusb
-   or
-   $ sudo pip install --pre pyusb
+$ sudo apt-get install python-2.7 pip python-qt4
+$ sudo apt-get install python-pip python-numpy python-serial
+$ sudo apt-get install libusb-1.0-0 libusb-1.0-0-dev 
+$ sudo pip install pyusb
+```
+if the pyusb install complains, try this:
+```
+$ sudo pip install --pre pyusb
 ```
 
 # MacOS X
 (tested on Mavericks)
 
 Install homebrew and Python: 
-[http://docs.python-guide.org/en/latest/starting/install/osx/]
+http://docs.python-guide.org/en/latest/starting/install/osx/
 
 ```
 % brew install python
