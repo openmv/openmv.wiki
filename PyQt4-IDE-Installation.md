@@ -4,7 +4,6 @@ The following modules are required for the PyQt4 IDE:
 * PyQt4
 * pySerial
 * PyUSB
-* numpy
 
 You also need:
 * libusb for your platform
@@ -14,8 +13,9 @@ You also need:
 
 The following commands will install the above modules on Debian, Ubuntu, Mint, etc.:
 ```
-$ sudo apt-get install python-2.7 pip python-qt4
-$ sudo apt-get install python-pip python-numpy
+$ sudo apt-get install python-2.7
+$ sudo apt-get install python-qt4
+$ sudo apt-get install python-pip
 $ sudo apt-get install libusb-1.0-0 libusb-1.0-0-dev 
 $ sudo pip install pyserial
 $ sudo pip install pyusb
@@ -46,7 +46,6 @@ Next, install Python, modules, and libraries:
 % brew install pyqt
 % pip install pyserial
 % pip install --pre pyusb
-% pip install numpy
 ```
 
 # Windows
@@ -54,7 +53,10 @@ Next, install Python, modules, and libraries:
 
 Install the latest Python 2.7: https://www.python.org/downloads/.
 
-Install Numpy and pySerial in binary form from: http://www.lfd.uci.edu/~gohlke/pythonlibs/
+Install PyQt4 binary packages from: http://www.riverbankcomputing.com/software/pyqt/download
+Scroll down and select the appropriate Python version and the 32- or 64-bit installer as appropriate.
+
+Install pySerial in binary form from: http://www.lfd.uci.edu/~gohlke/pythonlibs/
 
 Download the latest version of PyUSB from: http://sourceforge.net/projects/pyusb/files/. Then, unzip the file. Finally, from the command line, run:
 ```     c:\python27\python.exe setup.py install```
