@@ -9,7 +9,7 @@ Two important notes before you install Python 2.7 from: [[https://www.python.org
 
 Now go ahead and download and install Python. You may also find this guide useful for installing pip: [[http://docs.python-guide.org/en/latest/starting/install/win/]]
 
-## Install Numpy, Pillow, and PySerial
+## Install Numpy, Pillow, and pySerial
 
 Download Python 2.7, x64 or x86 binary installers for these packages here: [[http://www.lfd.uci.edu/~gohlke/pythonlibs/]]
 
