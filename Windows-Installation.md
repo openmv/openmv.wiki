@@ -13,6 +13,10 @@ Now go ahead and download and install Python. You may also find this guide usefu
 
 Download Python 2.7, x64 or x86 binary installers for these packages here: [[http://www.lfd.uci.edu/~gohlke/pythonlibs/]]
 
+## Install PyGTK
+
+Download and install the PyGTK installer for windows from: [[http://www.pygtk.org/downloads.html]]
+
 ## Install PyUSB and libusb
 
 Download the latest version of PyUSB from: [[http://sourceforge.net/projects/pyusb/files/]]. Then, unzip the file. Finally, from the command line, run:
