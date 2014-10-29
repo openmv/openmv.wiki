@@ -23,7 +23,7 @@ try [[generating SSH keys and associating with your GitHub account|https://help.
 You'll need to install a variety of software before you can get started with OpenMV Cam IDE.
 
 ## PyQt4-based IDE:
-* [[PyQt4 IDE Installation]]
+* [[PyQt4 IDE Installation]] (Windows, Mac, Linux)
 
 ## Original gtk-based IDE:
 * [[Linux Installation]]
