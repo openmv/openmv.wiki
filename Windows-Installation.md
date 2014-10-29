@@ -17,6 +17,14 @@ Download Python 2.7, x64 or x86 binary installers for these packages here: [[htt
 
 Download and install the PyGTK installer for windows from: [[http://www.pygtk.org/downloads.html]]
 
+## Install vte
+
+TBD
+
+## Install gtksourceview2
+
+TBD
+
 ## Install PyUSB and libusb
 
 Download the latest version of PyUSB from: [[http://sourceforge.net/projects/pyusb/files/]]. Then, unzip the file. Finally, from the command line, run:
