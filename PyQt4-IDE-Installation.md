@@ -1,15 +1,13 @@
 # Summary
-The following modules are required for the PyQt4 IDE
-
-* ConfigParser (configparser for Python3)
+The following modules are required for the PyQt4 IDE:
+* ConfigParser
 * PyQt4
 * pySerial
 * PyUSB
 * numpy
 
 You also need:
-
-libusb for your platform
+* libusb for your platform
 
 # Linux
 (Tested on Linux Mint 13)
