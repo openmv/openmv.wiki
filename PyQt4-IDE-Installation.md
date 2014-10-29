@@ -15,8 +15,9 @@ You also need:
 The following commands will install the above modules on Debian, Ubuntu, Mint, etc.:
 ```
 $ sudo apt-get install python-2.7 pip python-qt4
-$ sudo apt-get install python-pip python-numpy python-serial
+$ sudo apt-get install python-pip python-numpy
 $ sudo apt-get install libusb-1.0-0 libusb-1.0-0-dev 
+$ sudo pip install pyserial
 $ sudo pip install pyusb
 ```
 if the pyusb install complains, try this:
