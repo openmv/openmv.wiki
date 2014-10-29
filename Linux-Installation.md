@@ -1,15 +1,23 @@
-## Linux Debian, Ubuntu, Mint
+# Linux Debian, Ubuntu, Mint
 Note: Tested on Mint 13
 
-### Install libusb
+## Install Python 2.7
+
+     $ sudo apt-get install python2.7
+
+## Install libusb
 
      $ sudo apt-get install libusb-1.0-0 libusb-1.0-0-dev 
 
-### Install Python PIP
+## Install numpy, PySerial, PIL
+
+     $ sudo apt-get install python-numpy python-serial python-imaging
+
+## Install Python PIP
 
      $ sudo apt-get install python-pip
 
-### Install PyUSB
+## Install PyUSB
 
      $ sudo pip install pyusb
 
@@ -21,19 +29,15 @@ Then use the --pre flag instead.. It tells pip to accept pre-release (alpha, bet
 
      $ sudo pip install --pre pyusb
 
-### Install vte
+## Install vte
 
      $ sudo apt-get install python-vte
 
-### Install pySerial
-
-     $ sudo apt-get install python-serial
-
-### Install gtksourceview2
+## Install gtksourceview2
 
      $ sudo apt-get install python-gtksourceview2
 
-### Install udev rules
+## Install udev rules
 
 To set permissions when the OpenMV Cam is plugged in, you'll have to install the udev rules file found in the ```udev``` subdirectory of the openmv directory.
 
