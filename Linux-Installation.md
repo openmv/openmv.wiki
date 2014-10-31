@@ -1,41 +1,13 @@
 # Linux Debian, Ubuntu, Mint
-Note: Tested on Mint 13
+Note: Tested on Mint 13, Ubuntu 14.04
 
-## Install Python 2.7
+## Install Python, Python-dev and PIP
 
-     $ sudo apt-get install python2.7
+     $ sudo apt-get install python2.7 python-dev python-pip
 
-## Install libusb
+## Install/Upgrade dependencies
 
-     $ sudo apt-get install libusb-1.0-0 libusb-1.0-0-dev 
-
-## Install numpy, PySerial, PIL
-
-     $ sudo apt-get install python-numpy python-serial python-imaging
-
-## Install Python PIP
-
-     $ sudo apt-get install python-pip
-
-## Install PyUSB
-
-     $ sudo pip install pyusb
-
-If you are getting the following error:
-
-       Could not find a version that satisfies the requirement pyusb (from versions: 1.0.0a2, 1.0.0a2, 1.0.0a3, 1.0.0a3, 1.0.0b1)
-
-Then use the --pre flag instead.. It tells pip to accept pre-release (alpha, beta) versions.
-
-     $ sudo pip install --pre pyusb
-
-## Install vte
-
-     $ sudo apt-get install python-vte
-
-## Install gtksourceview2
-
-     $ sudo apt-get install python-gtksourceview2
+     $ sudo pip install --allow-all-external --allow-unverified PyGTKCodeBuffer numpy pyserial pyusb==1.0.0b2 Pillow PyGTKCodeBuffer
 
 ## Install udev rules
 
