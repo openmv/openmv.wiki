@@ -5,7 +5,7 @@ Note: Tested on Mint 13, Ubuntu 14.04
 
      $ sudo apt-get install python2.7 python-dev python-pip
 
-## Install/Upgrade dependencies
+## Install dependencies
 
      $ sudo pip install --allow-all-external --allow-unverified PyGTKCodeBuffer numpy pyserial pyusb==1.0.0b2 Pillow PyGTKCodeBuffer
 
