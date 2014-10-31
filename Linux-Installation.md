@@ -1,7 +1,10 @@
 # Linux Debian, Ubuntu, Mint
 Note: Tested on Mint 13, Ubuntu 14.04
 
-## Install Python, Python-dev and PIP
+## Download the latest stable release
+[https://github.com/iabdalkader/openmv/releases](https://github.com/iabdalkader/openmv/releases)
+
+## Install Python
 
      $ sudo apt-get install python2.7 python-dev python-pip
 
@@ -17,7 +20,10 @@ To set permissions when the OpenMV Cam is plugged in, you'll have to install the
      $ sudo cp 50-openmv.rules /etc/udev/rules.d/
      $ sudo udevadm control --reload-rules
 
-The changes won't take effect until you've unplugged the OpenMV Cam from USB and plugged it back in again.
+Disconnect and reconnect the camera.
+
+## Update the firmware
+![](https://raw.githubusercontent.com/iabdalkader/openmv/master/imgs/firmware_update.png)
 
 ## Next: Examples
 
