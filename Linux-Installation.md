@@ -20,10 +20,12 @@ To set permissions when the OpenMV Cam is plugged in, you'll have to install the
      $ sudo cp 50-openmv.rules /etc/udev/rules.d/
      $ sudo udevadm control --reload-rules
 
-Disconnect and reconnect the camera.
-
 ## Update the firmware
-![](https://raw.githubusercontent.com/iabdalkader/openmv/master/imgs/firmware_update.png)
+* Connect the camera to USB-2.0 port
+* Start the IDE and connect to the camera.
+* Use the built-in DFU uploader to update the firmware.
+      
+  ![](https://raw.githubusercontent.com/iabdalkader/openmv/master/imgs/firmware_update.png)
 
 ## Next: Examples
 
