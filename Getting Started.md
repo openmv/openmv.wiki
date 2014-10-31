@@ -25,7 +25,7 @@ You'll need to install a variety of software before you can get started with Ope
 ## PyQt4-based IDE:
 * [[PyQt4 IDE Installation]] (Windows, Mac, Linux)
 
-## Original gtk-based IDE:
+## GTK-based IDE:
 * [[Linux Installation]]
 * [[Windows Installation]]
 * [[MacOS X Installation]]
