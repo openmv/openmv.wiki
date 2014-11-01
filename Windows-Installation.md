@@ -29,8 +29,7 @@ Then download and install libusb-win32 from: [[http://sourceforge.net/projects/l
 
 ## Install STM32 VCP Driver
 
-Download and install the STM32 Virtual Com Port driver from: [[http://www.st.com/web/en/catalog/tools/PF257938
-]]
+Download and install the STM32 Virtual Com Port driver from: [[http://www.st.com/web/en/catalog/tools/PF257938]]
 
 ## Running the IDE
 
