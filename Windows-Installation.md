@@ -27,9 +27,9 @@ c:\python27\python.exe setup.py install
 
 Then download and install libusb-win32 from: [[http://sourceforge.net/projects/libusb-win32/files/]]
 
-## Install STM32 VCP Driver
+## Install VCP Driver
 
-Download and install the STM32 Virtual Com Port driver from: [[http://www.st.com/web/en/catalog/tools/PF257938]]
+Follow the Micro Python board setup guide [[http://micropython.org/static/doc/Micro-Python-Windows-setup.pdf Micro-Python-Windows-setup.pdf]] which basically says to open the device manager, find the "Pyboard Virtual Comm Port" device, right click and update the comm port driver, select to browse your computer, and tell Windows to look on the actual mass storage device for the OpenMV Cam (there's a .inf file that is used).
 
 ## Running the IDE
 
