@@ -27,14 +27,6 @@ c:\python27\python.exe setup.py install
 
 Then download and install libusb-win32 from: [[http://sourceforge.net/projects/libusb-win32/files/]]
 
-## Install Git for Windows
-
-[[https://windows.github.com]]
-
-## Get the Software With Git
-
-Go to the main repository [[https://github.com/iabdalkader/openmv]] and click the _Clone In Desktop_ button.
-
 ## Install STM32 VCP Driver
 
 Download and install the STM32 Virtual Com Port driver from: [[http://www.st.com/web/en/catalog/tools/PF257938
