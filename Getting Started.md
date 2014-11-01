@@ -2,7 +2,7 @@
 
 Plug in the camera into your computer's USB. If everything is ok, you should see the LED blinking a blue heartbeat.  If you don't see that, contact us on the openmvcam Google group.
 
-## Getting the openmv Software
+## Getting the OpenMV Software
 
 The latest stable release can be found here:
 
