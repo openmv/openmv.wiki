@@ -19,12 +19,8 @@ Run the following commands
 
 You may also find this [guide](http://docs.python-guide.org/en/latest/starting/install/win/) useful for installing Python/pip: 
 
-## Install all-in-one PyGTK installer
-
-[http://ftp.gnome.org/pub/GNOME/binaries/win32/pygtk/2.22/pygtk-all-in-one-2.22.6.win32-py2.7.msi](http://ftp.gnome.org/pub/GNOME/binaries/win32/pygtk/2.22/pygtk-all-in-one-2.22.6.win32-py2.7.msi)
-
-## Install dependencies
-Download the Microsoft Visual C++ Compiler for Python 2.7
+## Installing dependencies
+Download and install the Microsoft Visual C++ Compiler for Python 2.7
 
 [aka.ms/vcpython27](aka.ms/vcpython27)
 
@@ -32,15 +28,9 @@ Install dependencies using pip
 
 `C:\> python -m pip install --allow-all-external --allow-unverified PyGTKCodeBuffer numpy pyserial pyusb==1.0.0b2 Pillow PyGTKCodeBuffer`
 
-## Install PyUSB and libusb
+Finally install PyGTK using the all-in-one installer
 
-Download the latest version of PyUSB from: [[http://sourceforge.net/projects/pyusb/files/]]. Then, unzip the file. Finally, from the command line, run:
-
-```
-c:\python27\python.exe setup.py install
-```
-
-Then download and install libusb-win32 from: [[http://sourceforge.net/projects/libusb-win32/files/]]
+[http://ftp.gnome.org/pub/GNOME/binaries/win32/pygtk/2.22/pygtk-all-in-one-2.22.6.win32-py2.7.msi](http://ftp.gnome.org/pub/GNOME/binaries/win32/pygtk/2.22/pygtk-all-in-one-2.22.6.win32-py2.7.msi)
 
 ## Install VCP Driver
 
