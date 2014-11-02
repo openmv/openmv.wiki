@@ -1,51 +1,40 @@
 # Windows - Under Construction
 
-## Install Python2.7/Pip
-
-_Make sure you check "Add Python.exe to Path"_
-
-[http://python.org/ftp/python/2.7.6/python-2.7.6.msi](http://python.org/ftp/python/2.7.6/python-2.7.6.msi)
-
-Download the get-pip.py script
-
-[https://raw.github.com/pypa/pip/master/contrib/get-pip.py](https://raw.github.com/pypa/pip/master/contrib/get-pip.py)
-
-Run the following commands
-
-`C:\>python get-pip.py`
-
-`C:\>python Python27/Tools/scripts/win_add2path.py`
-
-You may also find this [guide](http://docs.python-guide.org/en/latest/starting/install/win/) useful for installing Python/pip: 
-
 ## Installing dependencies
-Download and install the Microsoft Visual C++ Compiler for Python 2.7
+* Download and install Python-2.7 (*Make sure you check "Add Python.exe to Path"*)    
+    [http://python.org/ftp/python/2.7.6/python-2.7.6.msi](http://python.org/ftp/python/2.7.6/python-2.7.6.msi)   
 
+* Download the get-pip.py script  
+    [https://raw.github.com/pypa/pip/master/contrib/get-pip.py](https://raw.github.com/pypa/pip/master/contrib/get-pip.py)
+
+* Run the following commands   
+    ```C:\>python get-pip.py```  
+    ```C:\>python Python27/Tools/scripts/win_add2path.py```
+
+    *You may also find this [guide](http://docs.python-guide.org/en/latest/starting/install/win/) useful for installing Python and PIP*
+
+* Download and install the Microsoft Visual C++ Compiler   
 [aka.ms/vcpython27](aka.ms/vcpython27)
 
-Install dependencies using pip
+* Install Python modules using PIP   
+    ```C:\> python -m pip install --allow-all-external --allow-unverified PyGTKCodeBuffer numpy pyserial pyusb==1.0.0b2 Pillow PyGTKCodeBuffer```
 
-`C:\> python -m pip install --allow-all-external --allow-unverified PyGTKCodeBuffer numpy pyserial pyusb==1.0.0b2 Pillow PyGTKCodeBuffer`
+* Install PyGTK using the all-in-one installer   
+    [http://ftp.gnome.org/pub/GNOME/binaries/win32/pygtk/2.22/pygtk-all-in-one-2.22.6.win32-py2.7.msi](http://ftp.gnome.org/pub/GNOME/binaries/win32/pygtk/2.22/pygtk-all-in-one-2.22.6.win32-py2.7.msi)
 
-Finally install PyGTK using the all-in-one installer
+* Install the VCP Driver   
+    Follow the Micro Python board setup guide [[http://micropython.org/static/doc/Micro-Python-Windows-setup.pdf Micro-Python-Windows-setup.pdf]] which basically says to open the device manager, find the "Pyboard Virtual Comm Port" device, right click and update the comm port driver, select to browse your computer, and tell Windows to look on the actual mass storage device for the OpenMV Cam (there's a .inf file that is used).
 
-[http://ftp.gnome.org/pub/GNOME/binaries/win32/pygtk/2.22/pygtk-all-in-one-2.22.6.win32-py2.7.msi](http://ftp.gnome.org/pub/GNOME/binaries/win32/pygtk/2.22/pygtk-all-in-one-2.22.6.win32-py2.7.msi)
+* Install libusb backend using [zadig](http://zadig.akeo.ie/)   
+    ![](https://raw.githubusercontent.com/iabdalkader/openmv/master/imgs/zadig.png)   
 
-## Install VCP Driver
+## Running the IDE   
+* Download the latest OpenMV software release   
+    [https://github.com/iabdalkader/openmv/releases](https://github.com/iabdalkader/openmv/releases)
 
-Follow the Micro Python board setup guide [[http://micropython.org/static/doc/Micro-Python-Windows-setup.pdf Micro-Python-Windows-setup.pdf]] which basically says to open the device manager, find the "Pyboard Virtual Comm Port" device, right click and update the comm port driver, select to browse your computer, and tell Windows to look on the actual mass storage device for the OpenMV Cam (there's a .inf file that is used).
+* Right click the ```openmv-ide.py``` file in ```openmv\usr\``` and select ```Open with...``` and then select Python and check the box that tells Windows to always use Python to open this file type. After that you can double-click the ```openmv-ide.py``` file.
 
-## Download and extract the latest stable release
-
-[https://github.com/iabdalkader/openmv/releases](https://github.com/iabdalkader/openmv/releases)
-
-## Running the IDE
-
-Right click the ```openmv-ide.py``` file in ```openmv\usr\``` and select ```Open with...``` and then select Python and check the box that tells Windows to always use Python to open this file type. After that you can double-click the ```openmv-ide.py``` file.
-
-If you don't see Python listed, check your path and installation.
-
-You can also run from the command shell (cmd.exe).  Just run ```python openmv-ide.py```
+    *You can also run from the command shell (cmd.exe).  Just run ```python openmv-ide.py```*
 
 ## Next: Examples
 
