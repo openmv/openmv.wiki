@@ -12,7 +12,7 @@
     *You may also find this [guide](http://docs.python-guide.org/en/latest/starting/install/win/) useful for installing Python and PIP*
 
 * Download and install the Microsoft Visual C++ Compiler   
-[aka.ms/vcpython27](aka.ms/vcpython27)
+[http://aka.ms/vcpython27](http://aka.ms/vcpython27)
 
 * Install Python modules using PIP   
     ```C:\> python -m pip install --allow-all-external --allow-unverified PyGTKCodeBuffer numpy pyserial pyusb==1.0.0b2 Pillow PyGTKCodeBuffer```
