@@ -2,20 +2,35 @@
 
 ## Install Python 2.7
 
-Two important notes before you install Python 2.7 from: [[https://www.python.org/downloads/]].
+_Make sure you check "Add Python.exe to Path"_
 
-* Be sure to get the appropriate 32-bit or 64-bit version for your computer.
-* Manually choose to install Python on your path when selecting components to install.
+[http://python.org/ftp/python/2.7.6/python-2.7.6.msi](http://python.org/ftp/python/2.7.6/python-2.7.6.msi)
 
-Now go ahead and download and install Python. You may also find this guide useful for installing pip: [[http://docs.python-guide.org/en/latest/starting/install/win/]]
+## Install Pip
+Download the get-pip.py script
 
-## Install Numpy, Pillow, and pySerial
+[https://raw.github.com/pypa/pip/master/contrib/get-pip.py](https://raw.github.com/pypa/pip/master/contrib/get-pip.py)
 
-Download Python 2.7, x64 or x86 binary installers for these packages here: [[http://www.lfd.uci.edu/~gohlke/pythonlibs/]]
+Run the following commands
 
-## Install PyGTK
+`C:\>python get-pip.py`
 
-Download and install the PyGTK installer for windows from: [[http://www.pygtk.org/downloads.html]]
+`C:\>python Python27/Tools/scripts/win_add2path.py`
+
+You may also find this [guide](http://docs.python-guide.org/en/latest/starting/install/win/) useful for installing Python/pip: 
+
+## Install all-in-one PyGTK installer
+
+[http://ftp.gnome.org/pub/GNOME/binaries/win32/pygtk/2.22/pygtk-all-in-one-2.22.6.win32-py2.7.msi](http://ftp.gnome.org/pub/GNOME/binaries/win32/pygtk/2.22/pygtk-all-in-one-2.22.6.win32-py2.7.msi)
+
+## Install dependencies
+Download the Microsoft Visual C++ Compiler for Python 2.7
+
+[aka.ms/vcpython27](aka.ms/vcpython27)
+
+Install dependencies using pip
+
+`C:\> python -m pip install --allow-all-external --allow-unverified PyGTKCodeBuffer numpy pyserial pyusb==1.0.0b2 Pillow PyGTKCodeBuffer`
 
 ## Install PyUSB and libusb
 
@@ -30,6 +45,10 @@ Then download and install libusb-win32 from: [[http://sourceforge.net/projects/l
 ## Install VCP Driver
 
 Follow the Micro Python board setup guide [[http://micropython.org/static/doc/Micro-Python-Windows-setup.pdf Micro-Python-Windows-setup.pdf]] which basically says to open the device manager, find the "Pyboard Virtual Comm Port" device, right click and update the comm port driver, select to browse your computer, and tell Windows to look on the actual mass storage device for the OpenMV Cam (there's a .inf file that is used).
+
+## Download and extract the latest stable release
+
+[https://github.com/iabdalkader/openmv/releases](https://github.com/iabdalkader/openmv/releases)
 
 ## Running the IDE
 
