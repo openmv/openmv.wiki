@@ -1,5 +1,3 @@
-# Windows - Under Construction
-
 ## Installing dependencies
 * Download and install Python-2.7 (*Make sure you check "Add Python.exe to Path"*)    
     [http://python.org/ftp/python/2.7.6/python-2.7.6.msi](http://python.org/ftp/python/2.7.6/python-2.7.6.msi)   
@@ -39,3 +37,5 @@
 ## Next: Examples
 
 Next you'll probably want to try running the script [[Examples]].
+
+*Tested on Windows 7*
