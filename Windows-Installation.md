@@ -1,12 +1,11 @@
 # Windows - Under Construction
 
-## Install Python 2.7
+## Install Python2.7/Pip
 
 _Make sure you check "Add Python.exe to Path"_
 
 [http://python.org/ftp/python/2.7.6/python-2.7.6.msi](http://python.org/ftp/python/2.7.6/python-2.7.6.msi)
 
-## Install Pip
 Download the get-pip.py script
 
 [https://raw.github.com/pypa/pip/master/contrib/get-pip.py](https://raw.github.com/pypa/pip/master/contrib/get-pip.py)
