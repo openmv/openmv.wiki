@@ -30,7 +30,7 @@
 
 ## Running the IDE   
 * Download the latest OpenMV software release   
-    [https://github.com/iabdalkader/openmv/releases](https://github.com/iabdalkader/openmv/releases)
+    [https://github.com/iabdalkader/openmv/releases/latest](https://github.com/iabdalkader/openmv/releases/latest)
 
 * Right click the ```openmv-ide.py``` file in ```openmv\usr\``` and select ```Open with...``` and then select Python and check the box that tells Windows to always use Python to open this file type. After that you can double-click the ```openmv-ide.py``` file.
 
