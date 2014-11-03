@@ -9,6 +9,10 @@ Install python with homebrew: [[http://docs.python-guide.org/en/latest/starting/
 
      $ sudo pip install --allow-all-external --allow-unverified PyGTKCodeBuffer numpy pyserial pyusb==1.0.0b2 Pillow PyGTKCodeBuffer
 
+Add this to your .bash_profile:
+
+     export PYTHONPATH=/usr/local/lib/python2.7/site-packages:$PYTHONPATH
+
 ### MacPorts
 
 MacPorts instructions: [[https://www.macports.org/install.php installation]]
