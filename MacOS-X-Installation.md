@@ -17,9 +17,28 @@ Run this in a terminal prompt and follow the instructions:
 
      $ brew install pygtk
 
-Add this to your .bash_profile:
+Add this to your ```~/.bash_profile``` so Python can find the Python modules you installed with Homebrew:
 
      export PYTHONPATH=/usr/local/lib/python2.7/site-packages:$PYTHONPATH
+
+## Serial Port
+
+To find the serial port used by your OpenMV Cam, unplug all USB serial devices, plug in your OpenMV cam, and issue the following command:
+
+     $ ls /dev/tty.usbmodem*
+
+You should see something like the following, which is the serial device for your OpenMV Cam.
+
+     /dev/tty.usbmodem1422
+
+Next, create a ```openmv.config``` file in the ```openmv/usr``` directory that contains the following. Be sure to set serial_port to the device you found with the ```ls``` command above:
+
+     [main]
+     board = openmv1
+     serial_port = _/dev/tty.usbmodem1422_
+     recent =
+
+Now launch the IDE by typing ```./openmv-ide.py``` from the ```openmv/usr``` directory.
 
 ## Next: Examples
 
