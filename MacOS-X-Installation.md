@@ -31,11 +31,11 @@ You should see something like the following, which is the serial device for your
 
      /dev/tty.usbmodem1422
 
-Next, create a ```openmv.config``` file in the ```openmv/usr``` directory that contains the following. Be sure to set serial_port to the device you found with the ```ls``` command above:
+Next, create a ```openmv.config``` file in the ```openmv/usr``` directory that contains the following. Be sure to set serial_port to the device you found with the serial port device you found with ```ls``` above:
 
      [main]
      board = openmv1
-     serial_port = _/dev/tty.usbmodem1422_
+     serial_port = /dev/tty.usbmodem1422
      recent =
 
 Now launch the IDE by typing ```./openmv-ide.py``` from the ```openmv/usr``` directory.
