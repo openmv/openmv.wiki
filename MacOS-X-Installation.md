@@ -5,9 +5,15 @@ Note: tested on Mac OS X Mavericks (10.9)
 
 Install python with homebrew: [[http://docs.python-guide.org/en/latest/starting/install/osx/]]
 
+## Virtualenv
+
+TBD.
+
 ## Install dependencies
 
      $ sudo pip install --allow-all-external --allow-unverified PyGTKCodeBuffer numpy pyserial pyusb==1.0.0b2 Pillow PyGTKCodeBuffer
+
+     $ brew install pygtk
 
 Add this to your .bash_profile:
 
