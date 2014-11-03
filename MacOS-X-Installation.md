@@ -15,7 +15,7 @@ Run this in a terminal prompt and follow the instructions:
 
      $ sudo pip install numpy pyserial pyusb==1.0.0b2 Pillow PyGTKCodeBuffer
 
-     $ brew install pygtk
+     $ brew install pygtk libusb
 
 Add this to your ```~/.bash_profile``` so Python can find the Python modules you installed with Homebrew:
 
