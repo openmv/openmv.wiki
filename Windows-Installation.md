@@ -1,6 +1,6 @@
 ## Installing dependencies
 * Download and install Python-2.7 (*Make sure you check "Add Python.exe to Path"*)    
-    [http://python.org/ftp/python/2.7.6/python-2.7.6.msi](http://python.org/ftp/python/2.7.6/python-2.7.6.msi)   
+    [https://www.python.org/ftp/python/2.7.8/python-2.7.8.msi]https://www.python.org/ftp/python/2.7.8/python-2.7.8.msi)   
 
 * Download the get-pip.py script  
     [https://raw.github.com/pypa/pip/master/contrib/get-pip.py](https://raw.github.com/pypa/pip/master/contrib/get-pip.py)
