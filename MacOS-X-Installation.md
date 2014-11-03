@@ -5,6 +5,10 @@ Note: tested on Mac OS X Mavericks (10.9)
 
 Install python with homebrew: [[http://docs.python-guide.org/en/latest/starting/install/osx/]]
 
+## Install dependencies
+
+     $ sudo pip install --allow-all-external --allow-unverified PyGTKCodeBuffer numpy pyserial pyusb==1.0.0b2 Pillow PyGTKCodeBuffer
+
 ### MacPorts
 
 MacPorts instructions: [[https://www.macports.org/install.php installation]]
