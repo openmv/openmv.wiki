@@ -5,14 +5,6 @@ Note: tested on Mac OS X Mavericks (10.9)
 
 Install python with homebrew: [[http://docs.python-guide.org/en/latest/starting/install/osx/]]
 
-## vte
-
-You'll first need to install XQuartz from: [[https://xquartz.macosforge.org]]
-
-Then
-
-     % sudo brew install vte
-
 ### MacPorts
 
 MacPorts instructions: [[https://www.macports.org/install.php installation]]
@@ -28,7 +20,6 @@ MacPorts instructions: [[https://www.macports.org/install.php installation]]
 
      % sudo port install gtk2
      % sudo port install py27-pygtk
-     % sudo port install vte
 
 Error: Failed to install gtk2
 Please see the log file for port gtk2 for details:
