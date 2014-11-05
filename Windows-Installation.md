@@ -24,7 +24,7 @@
     Follow the Micro Python board setup guide [[http://micropython.org/static/doc/Micro-Python-Windows-setup.pdf Micro-Python-Windows-setup.pdf]] which basically says to open the device manager, find the "Pyboard Virtual Comm Port" device, right click and update the comm port driver, select to browse your computer, and tell Windows to look on the actual mass storage device for the OpenMV Cam (there's a .inf file that is used).
 
 * Install libusb backend using [zadig](http://zadig.akeo.ie/)   
-Note: After this step, Windows default drivers will not be able to access the interface you choose here after, so choose the interface you're least likely to use (interface 0 is the Mass Storage Device, interface 1 is the CDC i.e com port), the IDE/libusb will have exclusive access to this interface. This is the best we can do with Windows right now.   
+Note: After this step, Windows default drivers will not be able to access the interface you choose here, so choose the interface you're least likely to use (interface 0 is the Mass Storage Device, interface 1 is the CDC i.e com port), the IDE/libusb will have exclusive access to this interface. This is the best we can do with Windows right now.   
     ![](https://raw.githubusercontent.com/iabdalkader/openmv/master/imgs/zadig.png)   
 
 ## Running the IDE   
