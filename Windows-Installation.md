@@ -1,3 +1,5 @@
+_Note: There's an all-in-one MSI package attached to the latest [release](https://github.com/iabdalkader/openmv/releases/latest), the following instructions for installing from scratch._
+
 ## Installing dependencies
 * Download and install Python-2.7 (*Make sure you check "Add Python.exe to Path"*)    
     [https://www.python.org/ftp/python/2.7.8/python-2.7.8.msi](https://www.python.org/ftp/python/2.7.8/python-2.7.8.msi)   
@@ -20,26 +22,26 @@
 * Install PyGTK using the all-in-one installer   
     [http://ftp.gnome.org/pub/GNOME/binaries/win32/pygtk/2.22/pygtk-all-in-one-2.22.6.win32-py2.7.msi](http://ftp.gnome.org/pub/GNOME/binaries/win32/pygtk/2.22/pygtk-all-in-one-2.22.6.win32-py2.7.msi)
 
+## Installing drivers
 * Install the VCP Driver   
     Follow the Micro Python board setup guide [[http://micropython.org/static/doc/Micro-Python-Windows-setup.pdf Micro-Python-Windows-setup.pdf]] which basically says to open the device manager, find the "Pyboard Virtual Comm Port" device, right click and update the comm port driver, select to browse your computer, and tell Windows to look on the actual mass storage device for the OpenMV Cam (there's a .inf file that is used).
 
 * Install libusb backend using [zadig](http://zadig.akeo.ie/)   
-Note: After this step, Windows default drivers will not be able to access the Mass Storage Device interface, the IDE/libusb will have exclusive access to this interface. This is the best we can do with Windows right now.   
+Choose the 3rd interface, this will give libusb exclusive access to OpenMV's debugging interface.   
+**TODO**: update image.   
     ![](https://raw.githubusercontent.com/iabdalkader/openmv/master/imgs/zadig.png)   
 
 ## Running the IDE   
 * Download the latest OpenMV software release   
     [https://github.com/iabdalkader/openmv/releases/latest](https://github.com/iabdalkader/openmv/releases/latest)
 
-* Set the correct COM port in ```openmv/usr/openmv.config``` ex:   
-    ```serial_port = COM1```
-
-* Right click the ```openmv-ide.py``` file in ```openmv\usr\``` and select ```Open with...``` and then select Python and check the box that tells Windows to always use Python to open this file type. After that you can double-click the ```openmv-ide.py``` file.
+* Right click the ```openmv-ide.py``` file in ```openmv\usr\``` and select ```Open with...``` and then select Python and check the box that tells Windows to always use Python to open this file type. After that you can double-click the ```openmv-ide.py``` file.    
 
     *You can also run from the command shell (cmd.exe).  Just run ```python openmv-ide.py```*
 
-## Next: Examples
+* Select the correct COM port using the preferences dialog and press the connect button.   
 
+## Next: Examples   
 Next you'll probably want to try running the script [[Examples]].
 
 *Tested on Windows 7*
