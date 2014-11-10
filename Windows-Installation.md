@@ -1,4 +1,4 @@
-_Note: There's an all-in-one MSI package attached to the latest [release](https://github.com/iabdalkader/openmv/releases/latest), the following instructions for installing from scratch._
+_Note: There's an all-in-one installer attached to the latest [release](https://github.com/iabdalkader/openmv/releases/latest), the following instructions for installing from scratch._
 
 ## Installing dependencies
 * Download and install Python-2.7 (*Make sure you check "Add Python.exe to Path"*)    
