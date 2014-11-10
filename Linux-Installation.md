@@ -10,7 +10,7 @@ Note: Tested on Mint 13, Ubuntu 14.04
 
 ## Install dependencies
 
-     $ sudo pip install --allow-all-external --allow-unverified PyGTKCodeBuffer numpy pyserial pyusb==1.0.0b2 Pillow PyGTKCodeBuffer appdirs
+     $ sudo pip install --allow-all-external --allow-unverified PyGTKCodeBuffer numpy pyserial pyusb==1.0.0b2 Pillow PyGTKCodeBuffer
 
 ## Install udev rules
 
