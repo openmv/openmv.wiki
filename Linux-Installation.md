@@ -12,6 +12,10 @@ Note: Tested on Mint 13, Ubuntu 14.04
 
      $ sudo pip install --allow-all-external --allow-unverified PyGTKCodeBuffer numpy pyserial pyusb==1.0.0b2 Pillow PyGTKCodeBuffer
 
+## Install libusb
+
+     $ sudo apt-get install libusb-1.0-0 libusb-1.0-0-dev 
+
 ## Install udev rules
 
 To set permissions when the OpenMV Cam is plugged in, you'll have to install the udev rules file found in the ```udev``` subdirectory of the openmv directory.
