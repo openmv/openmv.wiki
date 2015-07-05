@@ -17,19 +17,18 @@ To update the firmware manually follow these steps:
 _Note: The IDE's built-in firmware updater does NOT support Windows to avoid any conflicts with other ST devices (like discovery boards). ST provides DFU drivers and a GUI util ([DfuSe](http://www.st.com/web/en/catalog/tools/FM147/CL1794/SC961/SS1533/PF257916))._
 
 ## Getting the OpenMV Software   
-The latest stable release can be found here:
-`https://github.com/iabdalkader/openmv/releases`
+Download the latest stable [release](https://github.com/iabdalkader/openmv/releases/latest).
 
 For development, clone the repository:   
-     $ git clone --recursive https://github.com/iabdalkader/openmv.git
+`git clone --recursive https://github.com/iabdalkader/openmv.git`
 
 If you already cloned the repo without the --recursive flag, then do this:   
-     $ rm -rf src/micropython
-     $ git submodule update --init --recursive
+`rm -rf src/micropython`    
+`git submodule update --init --recursive`
 
 When attempting the above, if you are getting this error:   
-     Permission denied (publickey).
-     fatal: The remote end hung up unexpectedly
+`Permission denied (publickey).`    
+`fatal: The remote end hung up unexpectedly`
 
 try [[generating SSH keys and associating with your GitHub            account|https://help.github.com/articles/generating-ssh-keys]]
 
