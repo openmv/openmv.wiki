@@ -17,7 +17,7 @@ To update the firmware manually follow these steps:
 _Note: The IDE's built-in firmware updater does NOT support Windows to avoid any conflicts with other ST devices (like discovery boards). ST provides DFU drivers and a GUI util ([DfuSe](http://www.st.com/web/en/catalog/tools/FM147/CL1794/SC961/SS1533/PF257916))._
 
 ## Getting the OpenMV Software   
-Download the latest stable [release](https://github.com/iabdalkader/openmv/releases/latest).
+Download the latest stable [release](https://github.com/openmv/openmv/releases/latest).
 
 For development, clone the repository:   
 `git clone --recursive https://github.com/iabdalkader/openmv.git`
