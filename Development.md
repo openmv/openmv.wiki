@@ -9,7 +9,7 @@ Extract the toolchain somewhere (for example /usr/local/arm-none-eabi) and add i
 `tar xf gcc-arm-none-eabi-x_x-xxxxqx-xxxxxxxx-linux.tar.bz2`
 
 Checkout OpenMV's source code     
-`git clone --recursive https://github.com/iabdalkader/openmv.git`
+`git clone --recursive https://github.com/openmv/openmv.git`
 
 Compile the firmware      
 `cd openmv/src/ && make`
