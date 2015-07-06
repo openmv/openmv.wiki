@@ -20,7 +20,7 @@ _Note: The IDE's built-in firmware updater does NOT support Windows to avoid any
 Download the latest stable [release](https://github.com/openmv/openmv/releases/latest).
 
 For development, clone the repository:   
-`git clone --recursive https://github.com/iabdalkader/openmv.git`
+`git clone --recursive https://github.com/openmv/openmv.git`
 
 If you already cloned the repo without the --recursive flag, then do this:   
 `rm -rf src/micropython`    
