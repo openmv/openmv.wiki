@@ -2,7 +2,7 @@
 This page explains how to setup a development machine and start hacking OpenMV's code. Additionally, there's a few sections on the coding style, structure and components of the source code.
 
 ##Getting Started
-Download the ARM GNU toolchain, the last tested toolchain release is [4.8-2014-q2](https://launchpad.net/gcc-arm-embedded/4.8/4.8-2014-q2-update/+download/gcc-arm-none-eabi-4_8-2014q2-20140609-linux.tar.bz2)
+Download the ARM GNU toolchain, the last tested toolchain is release [4.8-2014-q2](https://launchpad.net/gcc-arm-embedded/4.8/4.8-2014-q2-update/+download/gcc-arm-none-eabi-4_8-2014q2-20140609-linux.tar.bz2)
 
 Extract the toolchain somewhere (for example in _/usr/local/_)     
 `cd /usr/local/`    
