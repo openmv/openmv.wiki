@@ -1,6 +1,5 @@
 ## Quick Start
-Plug in the camera into your computer's USB. If everything is ok, you should see the LED blinking a blue heartbeat.  If you don't see that, contact us on the openmvcam Google group.
-
+Plug in the camera into your computer's USB. If everything is ok, you should see the LED blinking a blue heartbeat.  If you don't see that, [contact us](mailto:openmv@openmv.io) for help.    
 ![](https://raw.githubusercontent.com/openmv/openmv/master/imgs/cam_usb.jpeg)
 
 ## Updating the firmware
