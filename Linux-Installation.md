@@ -11,7 +11,7 @@ Note: Tested on Arch Linux 64-bit, Ubuntu 14.04.2 (LTS) 64-bit
 ## Install IDE dependencies
 
 `sudo apt-get install python-gtksourceview2`    
-`sudo pip install numpy pyserial pyusb==1.0.0b2 Pillow`
+`sudo pip install numpy pyserial==2.7 pyusb==1.0.0b2 Pillow`
 
 ## Install libusb
 
