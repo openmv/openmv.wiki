@@ -5,13 +5,15 @@ Plug in the camera into your computer's USB. If everything is ok, you should see
 To update the firmware using the IDE follow these steps:
 
 * Plug in the OpenMV Cam to a USB port.
-* Use the IDE built-in dfu tool to update the firmware.
+* Use the IDE built-in dfu tool to update the firmware.  
 
-To update the firmware manually follow these steps:
+![](https://raw.githubusercontent.com/iabdalkader/openmv/master/imgs/firmware_update.png)
+
+If something goes wrong you could always recover the firmware manually by following these steps:
 
 * Connect BOOT to RST (or VOUT).
 * Plug in the OpenMV Cam to a USB port.
-* Type make flash, wait until it's done.
+* Go into `openmv/src` directory and type `make flash`.
 * Remove the jumper and reset the board.
 
 _Note: The IDE's built-in firmware updater does NOT support Windows to avoid any conflicts with other ST devices (like discovery boards). ST provides DFU drivers and a GUI util ([DfuSe](http://www.st.com/web/en/catalog/tools/FM147/CL1794/SC961/SS1533/PF257916))._
