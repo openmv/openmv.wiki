@@ -12,9 +12,12 @@ To update the firmware using the IDE follow these steps:
 
 If something goes wrong you could always recover the firmware manually by following these steps:
 
-* Connect BOOT to RST (or VOUT).
+* Connect BOOT to RST (or VOUT) using a jumper.  
+ 
+![](https://raw.githubusercontent.com/openmv/openmv/master/imgs/boot_jumper.jpeg)
+
 * Plug in the OpenMV Cam to a USB port.
-* Go into `openmv/src` directory and type `make flash`.
+* Go to the `openmv/src` directory and type `make flash`.
 * Remove the jumper and reset the board.
 
 _Note: The IDE's built-in firmware updater does NOT support Windows to avoid any conflicts with other ST devices (like discovery boards). ST provides DFU drivers and a GUI util ([DfuSe](http://www.st.com/web/en/catalog/tools/FM147/CL1794/SC961/SS1533/PF257916))._
