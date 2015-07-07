@@ -21,9 +21,9 @@ Note: Tested on Arch Linux 64-bit, Ubuntu 14.04.2 (LTS) 64-bit
 
 To set permissions when the OpenMV Cam is plugged in, you'll have to install the udev rules file found in the ```udev``` subdirectory of the openmv directory.
 
-     $ cd udev
-     $ sudo cp 50-openmv.rules /etc/udev/rules.d/
-     $ sudo udevadm control --reload-rules
+`cd openmv/udev`    
+`sudo cp 50-openmv.rules /etc/udev/rules.d/`    
+`sudo udevadm control --reload-rules`    
 
 ## Update the firmware
 * Connect the camera to USB-2.0 port.
