@@ -9,7 +9,7 @@ To update the firmware using the IDE follow these steps:
 
 To update the firmware manually follow these steps:
 
-* Connect BOOT0 to VCC on the debugging header.
+* Connect BOOT to RST (or VOUT).
 * Plug in the OpenMV Cam to a USB port.
 * Type make flash, wait until it's done.
 * Remove the jumper and reset the board.
