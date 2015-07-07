@@ -1,13 +1,14 @@
 ## Quick Start
 Plug in the camera into your computer's USB. If everything is ok, you should see the LED blinking a blue heartbeat.  If you don't see that, contact us on the openmvcam Google group.
 
+![](https://raw.githubusercontent.com/openmv/openmv/master/imgs/cam_usb.jpeg)
+
 ## Updating the firmware
 To update the firmware using the IDE follow these steps:
 
 * Plug in the OpenMV Cam to a USB port.
 * Use the IDE built-in dfu tool to update the firmware.  
-
-![](https://raw.githubusercontent.com/iabdalkader/openmv/master/imgs/firmware_update.png)
+![](https://raw.githubusercontent.com/openmv/openmv/master/imgs/firmware_update.png)
 
 If something goes wrong you could always recover the firmware manually by following these steps:
 
