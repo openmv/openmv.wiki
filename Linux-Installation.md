@@ -1,7 +1,6 @@
-# Linux Debian, Ubuntu, Mint
 Note: Tested on Arch Linux 64-bit, Ubuntu 14.04.2 (LTS) 64-bit
 
-## Download the latest stable release
+## Download the latest release
 [https://github.com/openmv/openmv/releases](https://github.com/iabdalkader/openmv/releases)
 
 ## Install Python 2.7
