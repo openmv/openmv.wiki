@@ -1,4 +1,4 @@
-Note: Tested on Arch Linux 64-bit, Ubuntu 14.04.2 (LTS) 64-bit
+Note: Tested on Arch Linux 64-bit, Ubuntu 14.04.2 (LTS) 64-bit, Linux Mint 17.2 64-bit
 
 ## Download the latest release
 [https://github.com/openmv/openmv/releases](https://github.com/iabdalkader/openmv/releases)
@@ -7,14 +7,14 @@ Note: Tested on Arch Linux 64-bit, Ubuntu 14.04.2 (LTS) 64-bit
 
 `sudo apt-get install python2.7 python-dev python-pip`
 
+## Install libusb
+
+`sudo apt-get install libusb-1.0-0 libusb-1.0-0-dev`
+
 ## Install IDE dependencies
 
 `sudo apt-get install python-gtksourceview2`    
 `sudo pip install numpy pyserial==2.7 pyusb==1.0.0b2 Pillow`
-
-## Install libusb
-
-`sudo apt-get install libusb-1.0-0 libusb-1.0-0-dev`
 
 ## Install udev rules
 
