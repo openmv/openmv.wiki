@@ -17,7 +17,7 @@ _Note: There's an all-in-one installer attached to the latest [release](https://
 [http://aka.ms/vcpython27](http://aka.ms/vcpython27)
 
 * Install Python modules using PIP   
-    ```C:\> python -m pip install --allow-all-external --allow-unverified PyGTKCodeBuffer numpy pyserial pyusb==1.0.0b2 Pillow PyGTKCodeBuffer```
+    ```C:\> python -m pip install numpy pyserial==2.7 pyusb==1.0.0b2 Pillow```
 
 * Install PyGTK using the all-in-one installer   
     [http://ftp.gnome.org/pub/GNOME/binaries/win32/pygtk/2.24/pygtk-all-in-one-2.24.2.win32-py2.7.msi](http://ftp.gnome.org/pub/GNOME/binaries/win32/pygtk/2.24/pygtk-all-in-one-2.24.2.win32-py2.7.msi)
