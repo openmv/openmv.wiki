@@ -17,19 +17,14 @@ _Note: There's an all-in-one installer attached to the latest [release](https://
 [http://aka.ms/vcpython27](http://aka.ms/vcpython27)
 
 * Install Python modules using PIP   
-    ```C:\> python -m pip install numpy pyserial==2.7 pyusb==1.0.0b2 Pillow```
+    ```C:\> python -m pip install numpy pyserial==2.7 Pillow```
 
 * Install PyGTK using the all-in-one installer   
     [http://ftp.gnome.org/pub/GNOME/binaries/win32/pygtk/2.24/pygtk-all-in-one-2.24.2.win32-py2.7.msi](http://ftp.gnome.org/pub/GNOME/binaries/win32/pygtk/2.24/pygtk-all-in-one-2.24.2.win32-py2.7.msi)
 
 ## Installing drivers
 * Install the VCP Driver   
-    Follow the Micro Python board setup guide [[http://micropython.org/static/doc/Micro-Python-Windows-setup.pdf Micro-Python-Windows-setup.pdf]] which basically says to open the device manager, find the "Pyboard Virtual Comm Port" device, right click and update the comm port driver, select to browse your computer, and tell Windows to look on the actual mass storage device for the OpenMV Cam (there's a .inf file that is used).
-
-* Install libusb backend using [zadig](http://zadig.akeo.ie/)   
-Choose the 3rd interface, this will give libusb exclusive access to OpenMV's debugging interface.   
-**TODO**: update image.   
-    ![](https://raw.githubusercontent.com/iabdalkader/openmv/master/imgs/zadig.png)   
+    Follow the Micro Python board setup guide [[http://micropython.org/static/doc/Micro-Python-Windows-setup.pdf Micro-Python-Windows-setup.pdf]] which basically says to open the device manager, find the "Pyboard Virtual Comm Port" device, right click and update the comm port driver, select to browse your computer, and tell Windows to look on the actual mass storage device for the OpenMV Cam (there's a .inf file that is used). 
 
 ## Running the IDE   
 * Download the latest OpenMV software release   
