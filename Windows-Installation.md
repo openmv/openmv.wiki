@@ -1,4 +1,4 @@
-_Note: There's a standalone package attached to the latest [release](https://github.com/iabdalkader/openmv/releases/latest), use DfuSe to update the firmware image included with the installer located in `C:\ProgramFiles\OpenMV\firmware\openmv.dfu`, the following instructions are for installing from scratch._
+_Note: There's a standalone package attached to the latest [release](https://github.com/iabdalkader/openmv/releases/latest), tested on Windows 7 32/64-bit, Windows 8 64-bit. Use DfuSe to update the firmware image included with the installer located in `C:\ProgramFiles\OpenMV\firmware\openmv.dfu`, the following instructions are for installing from scratch._
 
 ## Installing dependencies
 * Download and install Python-2.7 (*Make sure you check "Add Python.exe to Path"*)    
