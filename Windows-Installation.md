@@ -23,10 +23,10 @@ _Note: There's an all-in-one installer attached to the latest [release](https://
     [http://ftp.gnome.org/pub/GNOME/binaries/win32/pygtk/2.24/pygtk-all-in-one-2.24.2.win32-py2.7.msi](http://ftp.gnome.org/pub/GNOME/binaries/win32/pygtk/2.24/pygtk-all-in-one-2.24.2.win32-py2.7.msi)
 
 ## Installing drivers
-### Install the VCP Driver   
+#### Installing the VCP Driver   
 * Follow the Micro Python board setup guide [[http://micropython.org/static/doc/Micro-Python-Windows-setup.pdf Micro-Python-Windows-setup.pdf]] which basically says to open the device manager, find the "Pyboard Virtual Comm Port" device, right click and update the comm port driver, select to browse your computer, and tell Windows to look on the actual mass storage device for the OpenMV Cam (there's a .inf file that is used). 
 
-### Windows 8 Driver Signature Enforcement
+#### Windows 8 Driver Signature Enforcement
 If you get the error message “The third party INF does not contain digital signature information.” when installing the INF file follow these steps:
 * Click the “Power” button, press the <Shift> key and click restart at the same time.
 * You will get a screen that says “Choose an option.”  Select “Troubleshoot.”
