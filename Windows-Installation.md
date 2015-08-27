@@ -48,4 +48,3 @@ You should now be able to install the INF file successfully.
 
 ## Next: Examples   
 Next you'll probably want to try running the script [[Examples]].
-*Tested on Windows 7*
