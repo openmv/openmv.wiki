@@ -1,4 +1,4 @@
-Note: Tested on Arch Linux 64-bit, Ubuntu 14.04.2 (LTS) 64-bit, Linux Mint 17.2 64-bit
+_Note: There's a standalone package attached to the latest [release](https://github.com/iabdalkader/openmv/releases/latest), tested on Arch Linux 64-bit, Ubuntu 14.04.2 (LTS) 64-bit, Linux Mint 17.2 64-bit. Use DfuSe to update the firmware image included with the installer located in `C:\ProgramFiles\OpenMV\firmware\openmv.dfu`, the following instructions are for installing from scratch._
 
 ## Download the latest release
 [https://github.com/openmv/openmv/releases](https://github.com/iabdalkader/openmv/releases)
