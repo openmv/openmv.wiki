@@ -12,6 +12,11 @@ Run this in a terminal prompt and follow the instructions:
      $ brew install libusb pygtksourceview
      $ sudo pip install numpy pyserial==2.7 pyusb==1.0.0b2 Pillow
 
+## Install dependencies
+     $ port install python27 py27-pip libusb py-pygtk py27-pygtksourceview
+     $ sudo pip install numpy pyserial==2.7 pyusb==1.0.0b2 Pillow
+
+
 Add this to your ```~/.bash_profile``` so Python can find the Python modules you installed with Homebrew:
 
      export PYTHONPATH=/usr/local/lib/python2.7/site-packages:$PYTHONPATH
