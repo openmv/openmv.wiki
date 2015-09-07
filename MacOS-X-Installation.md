@@ -1,9 +1,6 @@
 # MacOS X - Under construction
-Note: tested on Mac OS X Mavericks (10.9)
 
-## Using System Python
-
-Rather than installing Python, use the version bundled with MacOS X.
+Note: There's a standalone package attached to the latest release, tested on Mac OS X Mavericks (10.9). Use DfuSe to update the firmware image included with the installer located in C:\ProgramFiles\OpenMV\firmware\openmv.dfu, the following instructions are for installing from scratch.
 
 ## Install Homebrew
 
@@ -12,10 +9,8 @@ Run this in a terminal prompt and follow the instructions:
      ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
 ## Install dependencies
-
-     $ sudo pip install numpy pyserial pyusb==1.0.0b2 Pillow PyGTKCodeBuffer
-
-     $ brew install pygtk libusb
+     $ brew install libusb pygtksourceview
+     $ sudo pip install numpy pyserial==2.7 pyusb==1.0.0b2 Pillow
 
 Add this to your ```~/.bash_profile``` so Python can find the Python modules you installed with Homebrew:
 
