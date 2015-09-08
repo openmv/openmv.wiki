@@ -2,15 +2,19 @@
 
 Note: There's a standalone package attached to the latest release, tested on Mac OS X Mavericks (10.9). Use DfuSe to update the firmware image included with the installer located in C:\ProgramFiles\OpenMV\firmware\openmv.dfu, the following instructions are for installing from scratch.
 
+# MacOS X - Under construction
+
+## Install pip
+     $ sudo easy_install pip
+
 ## Install Homebrew
 
 Run this in a terminal prompt and follow the instructions:
-
-     ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+     $ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
 ## Install dependencies
-     $ brew install libusb pygtksourceview
      $ sudo pip install numpy pyserial==2.7 pyusb==1.0.0b2 Pillow
+     $ brew install libusb pygtksourceview
 
 ## Install dependencies
      $ port install python27 py27-pip libusb py-pygtk py27-pygtksourceview
