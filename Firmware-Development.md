@@ -83,4 +83,8 @@ I hope you read the above section. It automates all this for you using QtCreator
 * To launch the OpenMV-IDE ``cd`` to the ``openmv/usr`` directory and type ``python openmv-ide.py``. This will launch the OpenMV-IDE.
 * To upgrade your firmware quickly you can use OpenMV-IDE which is (a little bit) faster than ``make flash``. Additionally, you don't have to put your OpenMV Cam into DFU mode to do the firmware upgrade. After you've connected to your board using OpenMV-IDE just click on the up arrow to open the firmware update dialog box and then click the ``OK`` button.
 
-If you have a difficult time connecting to your OpenMV Cam with OpenMV-IDE and keep getting the ``[Errno 16] Device or resource busy:'/dev/openmvcam'`` error just wait a ten seconds and try again. When you first attach your OpenMV Cam to Linux the IDE can't access it. 
+If you have a difficult time connecting to your OpenMV Cam with OpenMV-IDE and keep getting the ``[Errno 16] Device or resource busy:'/dev/openmvcam'`` error just wait a ten seconds and try again. When you first attach your OpenMV Cam to Linux the IDE can't access it.
+
+# OpenMV Releases
+
+If you want to use released firmware versus code that's on the bleeding edge of development then do ``git checkout (tag)`` to checkout a versioned firmware release. For example ``git checkout v1.1`` will point your Repo Clone to that release. Then, once you've done this you can follow all the above steps like normal. When you're ready to switch back to the main firmware branch do ``git checkout master``.
