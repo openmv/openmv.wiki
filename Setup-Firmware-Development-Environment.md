@@ -75,3 +75,14 @@ Okay, so now go back to the edit pane by clicking the ``Edit`` button on the lef
 If you need to load firmware onto your board for the first time or unbrick your board then disconnect your OpenMV Cam from your computer, attach a jumper wire between BOOT0 and RST, then attach your board back to your computer. After the board is connected your Linux Machine go to the ``Build`` menu in QtCreator and click ``Deploy All``. This will re-flash your OpenMV Cam in DFU (Device Firmware Update) mode. After the process finishes, disconnect your OpenMV Cam from your computer and remove the jumper - then re-attach it.
 
 Anyway, to end this section - QtCreator is awesome. I love the IDE. You're going to love the fact that it indexes the whole project and makes it super easy to edit the code. The IDE has a ton of features. I implore you to explore the menus, options, and click on everything to see what the IDE has to offer. Your ability to navigate through the code will be greatly increased with QtCreator.
+
+## OpenMV Development
+
+I hope you read the above section. It automates all this for you using QtCreator. Anyway, if you decided to skip out on all that. Here's how to develop the hard way:
+
+* To make the firmware ``cd`` to the ``openmv/src`` directory in the Repo and type ``make``. This will build the firmware in your terminal.
+* If you need to unbrick your OpenMV Cam disconnect if from the computer, attach a jumper between the BOOT0 pin and the RST pin, then re-attach your OpenMV Cam to your computer. Your OpenMV Cam should come up in DFU (Device Firmware Upgradable) mode. Next, type ``make flash`` and your OpenMV Cam should be reprogrammed. Once that finishes disconnect your OpenMV Cam from your computer and remove the jumper. Then re-attach your OpenMV Cam.
+* To launch the OpenMV-IDE ``cd`` to the ``openmv/usr`` directory and type ``python openmv-ide.py``. This will launch the OpenMV-IDE.
+* To upgrade your firmware quickly you can use OpenMV-IDE which is (a little bit) faster than ``make flash``. Additionally, you don't have to put your OpenMV Cam into DFU mode to do the firmware upgrade. After you've connected to your board using OpenMV-IDE just click on the up arrow to open the firmware update dialog box and then click the ``OK`` button.
+
+If you have a difficult time connecting to your OpenMV Cam with OpenMV-IDE and keep getting the ``[Errno 16] Device or resource busy:'/dev/openmvcam'`` error just wait a ten seconds and try again. When you first attach your OpenMV Cam to Linux the IDE can't access it. 
