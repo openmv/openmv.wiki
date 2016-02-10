@@ -1,8 +1,6 @@
-# Firmware Development Environment
-
 Hi, thanks for being interested in installing the OpenMV Firmware Development Environment. This guide will cover how to install the development environment on Windows, Mac, and Linux.
 
-## Windows Installation
+# Windows Installation
 
 Okay, I lied, there's no Windows development environment. Instead you can install Ubuntu on a virtual machine running on your windows machine:
 
@@ -10,7 +8,7 @@ Okay, I lied, there's no Windows development environment. Instead you can instal
 2. Download Ubuntu [here](http://www.ubuntu.com/desktop). Then use whatever virtual machine software you installed to install the operating system. VMware Player makes this easy with a automated install option where it will install everything for you without you having to do anything other than enter your name and password initially.
 3. Install any updates, etc. for your operating system. Also, if you're using VMware Player make sure to install VMware Tools so you can drag and drop files between your Windows desktop and Ubuntu desktop.
 
-## Mac Installation
+# Mac Installation
 
 Okay, I lied, there's no Mac development environment. Instead you can install Ubuntu on a virtual machine running on your mac machine:
 
@@ -18,7 +16,7 @@ Okay, I lied, there's no Mac development environment. Instead you can install Ub
 2. Download Ubuntu [here](http://www.ubuntu.com/desktop). Then use whatever virtual machine software you installed to install the operating system. VMware Fusion makes this easy with a automated install option where it will install everything for you without you having to do anything other than enter your name and password initially.
 3. Install any updates, etc. for your operating system. Also, if you're using VMware Fusion make sure to install VMware Tools so you can drag and drop files between your Mac desktop and Ubuntu desktop.
 
-## Linux Installation
+# Linux Installation
 
 Open a terminal and run the following commands:
 
@@ -40,7 +38,7 @@ This should install all the libraries and stuff on your computer. If you get an 
 
 Then log back out and log back in again. You should be ready to go now with the Firmware Development Environment.
 
-## Qt Creator Installation
+# Qt Creator Installation
 
 Alright, so if you're a VIM or Emacs user skip this section. If you're not, or you're looking for something new download QtCreator [here](http://www.qt.io/download-open-source/#section-3). QtCreator will give you a great development environment to work with on Linux.
 
@@ -76,7 +74,7 @@ If you need to load firmware onto your board for the first time or unbrick your 
 
 Anyway, to end this section - QtCreator is awesome. I love the IDE. You're going to love the fact that it indexes the whole project and makes it super easy to edit the code. The IDE has a ton of features. I implore you to explore the menus, options, and click on everything to see what the IDE has to offer. Your ability to navigate through the code will be greatly increased with QtCreator.
 
-## OpenMV Development
+# OpenMV Development
 
 I hope you read the above section. It automates all this for you using QtCreator. Anyway, if you decided to skip out on all that. Here's how to develop the hard way:
 
