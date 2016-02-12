@@ -65,7 +65,7 @@ This will make sure these files don't show up in the Git Repo without you having
 
 7. Next, click on ``Projects`` in the left hand sidebar. Add ``/src`` to the ``Build directory``.
 8. Then switch over to the Run Tab (top area) and go to the ``Deployment`` area. Add a ``Make`` ``Deployment Step`` and set the ``Make arguments:`` to ``flash``. Note: Click on the Build Tab (top area) to go back to the previous page.
-9. Now go down to the ``Run configuration`` on the same page. Add a ``Custom Executable`` option. For the executable write ``python``. For the command line arguments write ``usr/openmv-ide.py``. And for the working directory leave it as ``%{builddir}``.
+9. Now go down to the ``Run configuration`` on the same page. Add a ``Custom Executable`` option. For the executable write ``python``. For the command line arguments write ``%{sourceDir}/usr/openmv-ide.py``. And for the working directory leave it as ``%{builddir}``.
 10. And... that's it, you're all setup now.
 
 Okay, so now go back to the edit pane by clicking the ``Edit`` button on the left hand side bar. Feel free to explore the and play around with QtCreator - it's a very powerful IDE. Next, click on the ``Hammer`` icon on the bottom left hand corner. This will build all the code. If there's a problem building the firmware the IDE will automatically find all of the sections of the code with issues and take you exactly to the file with the problem when you clicking on the issue in the issues pane. When you're ready update the firmware click the ``Run`` button (green arrow) and this should launch OpenMV-IDE. From there you can use OpenMV-IDE to update the firmware and then test your changes. 
