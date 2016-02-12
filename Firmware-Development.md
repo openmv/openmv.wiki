@@ -47,7 +47,7 @@ _I have the complete Qt Development Environment installed on my Linux machine. I
 After installing QtCreator open it up and:
 
 1. Go to ``File -> New File or Project... -> Import Project -> Import Existing Project`` - a dialog box will then popup.
-2. Set the project name to ``openmv`` and the location to ``openmv/src`` (the src directory in the git repo you just installed) and then click ``Next``.
+2. Set the project name to ``openmv`` and the location to ``openmv`` (the git repo you just installed) and then click ``Next``.
 3. QtCreator will scan the Repo for all the source files and let you select which files to be part of the project. Set ``Show files matching:`` to ``*`` and clear ``Hide files matching:``.
 4. Hit ``Apply Filter`` and then click ``Next``.
 5. Finally, hit the ``Finish`` button. Also, notice that QtCreator has automatically detected that the project is a Git Repo. However, we don't want QtCreator's project files added to Git Repo, so, please switch the ``Add to version control:`` combo box to ``<None>``. Then click ``Finish``. If QtCreator crashes on you after this go to ``Options -> Build & Run -> Kits`` and make one of the ``Auto-detected`` kits the default by clicking ``Make Default``.
@@ -63,9 +63,9 @@ After installing QtCreator open it up and:
 
 This will make sure these files don't show up in the Git Repo without you having to modify the ``.gitignore`` file in the Repo. Note: We may change our mind on QtCreator files being in the repo in the future so as to make this setup process easier. The above ignores are completely undoable by just removing the ``.gitignore_global`` in your home directory. Anyway, for now, QtCreator is just something I (Kwabena) am using to develop with. You may like it too.
 
-7. Next, click on ``Projects`` in the left hand sidebar. Your build settings should be setup to work right out of the box. However, you may wish to add ``-j4`` to ``Make`` ``Build Steps``. So, click on the details option for the ``Make`` setting and add ``-j4`` to ``Make Arguments``. Do the same thing for ``Clean Steps``.
-8. Then switch over to the Run Tab (top area) and go to the ``Deployment`` area. Add a ``Make`` ``Deployment Step`` and set the argument to ``flash``. Note: Click on the Build Tab (top area) to go back to the previous page.
-9. Now go down to the ``Run configuration`` on the same page. Add a ``Custom Executable`` option. For the executable write ``python``. For the command line arguments write ``../usr/openmv-ide.py``. And for the working directory leave it as ``%{builddir}``.
+7. Next, click on ``Projects`` in the left hand sidebar. Add ``/src`` to the ``Build directory``.
+8. Then switch over to the Run Tab (top area) and go to the ``Deployment`` area. Add a ``Make`` ``Deployment Step`` and set the ``Make arguments:`` to ``flash``. Note: Click on the Build Tab (top area) to go back to the previous page.
+9. Now go down to the ``Run configuration`` on the same page. Add a ``Custom Executable`` option. For the executable write ``python``. For the command line arguments write ``usr/openmv-ide.py``. And for the working directory leave it as ``%{builddir}``.
 10. And... that's it, you're all setup now.
 
 Okay, so now go back to the edit pane by clicking the ``Edit`` button on the left hand side bar. Feel free to explore the and play around with QtCreator - it's a very powerful IDE. Next, click on the ``Hammer`` icon on the bottom left hand corner. This will build all the code. If there's a problem building the firmware the IDE will automatically find all of the sections of the code with issues and take you exactly to the file with the problem when you clicking on the issue in the issues pane. When you're ready update the firmware click the ``Run`` button (green arrow) and this should launch OpenMV-IDE. From there you can use OpenMV-IDE to update the firmware and then test your changes. 
