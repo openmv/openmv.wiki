@@ -48,7 +48,7 @@ After installing QtCreator open it up and:
 
 1. Go to ``File -> New File or Project... -> Import Project -> Import Existing Project`` - a dialog box will then popup.
 2. Set the project name to ``openmv`` and the location to ``openmv/src`` (the src directory in the git repo you just installed) and then click ``Next``.
-3. QtCreator will scan the Repo for all the source files and let you select which files to be part of the project. Add ``Makefile;`` to the ``Show files matching:`` box (you might need to remove it from the ``Hide files matching:`` box).
+3. QtCreator will scan the Repo for all the source files and let you select which files to be part of the project. Set ``Show files matching:`` to ``*`` and clear ``Hide files matching:``.
 4. Hit ``Apply Filter`` and then click ``Next``.
 5. Finally, hit the ``Finish`` button. Also, notice that QtCreator has automatically detected that the project is a Git Repo. However, we don't want QtCreator's project files added to Git Repo, so, please switch the ``Add to version control:`` combo box to ``<None>``. Then click ``Finish``. If QtCreator crashes on you after this go to ``Options -> Build & Run -> Kits`` and make one of the ``Auto-detected`` kits the default by clicking ``Make Default``.
 6. Next, we really don't want to see ``*.config``, ``*.creator``, ``*files``, and ``*.includes`` files in the Repo. So, please open up a terminal and execute the following commands:
