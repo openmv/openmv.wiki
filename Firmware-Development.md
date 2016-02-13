@@ -22,7 +22,7 @@ Open a terminal and run the following commands:
 
     sudo apt-get install gcc-arm-non-eabi
     sudo apt-get install libc6-i386
-    sudo apt-get install python2.7 python-dev python-pi
+    sudo apt-get install python2.7 python-dev python-pip
     sudo apt-get install libusb-1.0-0 libusb-1.0-0-dev
     sudo apt-get install python-gtksourceview2
     sudo pip install numpy pyserial==2.7 pyusb==1.0.0b2 Pillow
