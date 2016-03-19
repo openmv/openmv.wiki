@@ -5,7 +5,7 @@ _Note: There's a standalone package attached to the latest [release](https://git
     [https://www.python.org/ftp/python/2.7.8/python-2.7.8.msi](https://www.python.org/ftp/python/2.7.8/python-2.7.8.msi)   
 
 * Download the get-pip.py script  
-    [https://raw.github.com/pypa/pip/master/contrib/get-pip.py](https://raw.github.com/pypa/pip/master/contrib/get-pip.py)
+    [https://bootstrap.pypa.io/get-pip.py](https://bootstrap.pypa.io/get-pip.py)
 
 * Run the following commands   
     ```C:\>python get-pip.py```  
