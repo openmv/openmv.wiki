@@ -1,8 +1,8 @@
 _Note: There's a standalone package attached to the latest [release](https://github.com/iabdalkader/openmv/releases/latest), tested on Windows 7 32/64-bit, Windows 8 64-bit. Use DfuSe to update the firmware image included with the installer located in `C:\ProgramFiles\OpenMV\firmware\openmv.dfu`, the following instructions are for installing from scratch._
 
 ## Installing dependencies
-* Download and install Python-2.7 (*Make sure you check "Add Python.exe to Path"*)    
-    [https://www.python.org/ftp/python/2.7.8/python-2.7.8.msi](https://www.python.org/ftp/python/2.7.8/python-2.7.8.msi)   
+* Download and install Python-2.7 (Note: Check "Add Python.exe to Path")   
+    [https://www.python.org/ftp/python/2.7.8/python-2.7.8.msi](https://www.python.org/ftp/python/2.7.8/python-2.7.8.msi)  
 
 * Download the get-pip.py script  
     [https://bootstrap.pypa.io/get-pip.py](https://bootstrap.pypa.io/get-pip.py)
@@ -19,8 +19,8 @@ _Note: There's a standalone package attached to the latest [release](https://git
 * Install Python modules using PIP   
     ```C:\> python -m pip install numpy pyserial==2.7 Pillow```
 
-* Install PyGTK using the all-in-one installer   
-    [http://ftp.gnome.org/pub/GNOME/binaries/win32/pygtk/2.24/pygtk-all-in-one-2.24.2.win32-py2.7.msi](http://ftp.gnome.org/pub/GNOME/binaries/win32/pygtk/2.24/pygtk-all-in-one-2.24.2.win32-py2.7.msi)
+* Install PyGTK using the all-in-one installer (Note: Check "PyGtkSourceView 2.2")   
+    [http://ftp.gnome.org/pub/GNOME/binaries/win32/pygtk/2.24/pygtk-all-in-one-2.24.2.win32-py2.7.msi](http://ftp.gnome.org/pub/GNOME/binaries/win32/pygtk/2.24/pygtk-all-in-one-2.24.2.win32-py2.7.msi)   
 
 ## Installing drivers
 #### Installing the VCP Driver   
