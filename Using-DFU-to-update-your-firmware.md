@@ -16,6 +16,22 @@ _The `Upload Action` menu box downloads the current firmware on your OpenMV Cam 
 
 _Note: For release v1.4 the firmware dfu file is called `firmware.dfu` versus `openmv.dfu`. For release v1.5 and onward the firmware will be called `openmv.dfu`._
 
+# Mac
+
+Get [dfu-util](http://dfu-util.sourceforge.net/).
+
+Do `dfu-util -a 0 -D /path/to/dfuse-image.dfu` to flash the new firmware. You can get the latest firmware for your OpenMV Cam [here](https://github.com/openmv/openmv/releases). Either windows/linux downloads contain the latest firmware at `firmware/OPENMV2/openmv.dfu` in the zip archive.
+
+_Note: For release v1.4 the firmware dfu file is called `firmware.dfu` versus `openmv.dfu`. For release v1.5 and onward the firmware will be called `openmv.dfu`._
+
+# Linux
+
+Get [dfu-util](http://dfu-util.sourceforge.net/).
+
+Do `dfu-util -a 0 -D /path/to/dfuse-image.dfu` to flash the new firmware. You can get the latest firmware for your OpenMV Cam [here](https://github.com/openmv/openmv/releases). Either windows/linux downloads contain the latest firmware at `firmware/OPENMV2/openmv.dfu` in the zip archive.
+
+_Note: For release v1.4 the firmware dfu file is called `firmware.dfu` versus `openmv.dfu`. For release v1.5 and onward the firmware will be called `openmv.dfu`._
+
 # Finishing up
 
 Once the firmware update is complete please remove your OpenMV Cam from your computer, remove the jumper attaching `BOOT` to `RST` or `3.3V` and then re-attach your OpenMV Cam to your computer. Your OpenMV Cam should then run it's built-in-self-test after which it will be ready to use.
