@@ -18,17 +18,21 @@ _Note: For release v1.4 the firmware dfu file is called `firmware.dfu` versus `o
 
 # Mac
 
-Get [dfu-util](http://dfu-util.sourceforge.net/).
+We don't have an easy DFU update solution for Mac right now. However, any DFU update tool should be able to re-program your OpenMV Cam.
 
-Do `dfu-util -a 0 -D /path/to/dfuse-image.dfu` to flash the new firmware. You can get the latest firmware for your OpenMV Cam [here](https://github.com/openmv/openmv/releases). Either windows/linux downloads contain the latest firmware at `firmware/OPENMV2/openmv.dfu` in the zip archive.
+Additionally, we have this [DFU Update Script](http://github.com/openmv/openmv/blob/master/usr/pydfu.py) which if you have [libusb installed](https://github.com/openmv/openmv/blob/master/usr/README.md) should be able to update the firmware for you.
+
+If you install the [[Firmware Development]] then you can use the above DFU script in our build system process.
 
 _Note: For release v1.4 the firmware dfu file is called `firmware.dfu` versus `openmv.dfu`. For release v1.5 and onward the firmware will be called `openmv.dfu`._
 
 # Linux
 
-Get [dfu-util](http://dfu-util.sourceforge.net/).
+We don't have an easy DFU update solution for Mac right now. However, any DFU update tool should be able to re-program your OpenMV Cam.
 
-Do `dfu-util -a 0 -D /path/to/dfuse-image.dfu` to flash the new firmware. You can get the latest firmware for your OpenMV Cam [here](https://github.com/openmv/openmv/releases). Either windows/linux downloads contain the latest firmware at `firmware/OPENMV2/openmv.dfu` in the zip archive.
+Additionally, we have this [DFU Update Script](http://github.com/openmv/openmv/blob/master/usr/pydfu.py) which if you have [libusb installed](https://github.com/openmv/openmv/blob/master/usr/README.md) should be able to update the firmware for you.
+
+If you install the [[Firmware Development]] then you can use the above DFU script in our build system process.
 
 _Note: For release v1.4 the firmware dfu file is called `firmware.dfu` versus `openmv.dfu`. For release v1.5 and onward the firmware will be called `openmv.dfu`._
 
