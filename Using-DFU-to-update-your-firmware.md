@@ -18,21 +18,23 @@ _Note: For release v1.4 the firmware dfu file is called `firmware.dfu` versus `o
 
 # Mac
 
-We don't have an easy DFU update solution for Mac right now. However, any DFU update tool should be able to re-program your OpenMV Cam.
+We don't have an easy Mac GUI solution available for DFU update. If you can't find a Windows computer then you can install our DFU Script below:
 
-Additionally, we have this [DFU Update Script](http://github.com/openmv/openmv/blob/master/usr/pydfu.py) which if you have [libusb installed](https://github.com/openmv/openmv/blob/master/usr/README.md) should be able to update the firmware for you.
+  * See [README](https://github.com/openmv/openmv/blob/master/usr/README.md).
+  * See [PYDFU](http://github.com/openmv/openmv/blob/master/usr/pydfu.py).
 
-If you install the [[Firmware Development]] then you can use the above DFU script in our build system process.
+Alternatively, you can also install our [[Firmware Development]] environment which can do DFU updates.
 
 _Note: For release v1.4 the firmware dfu file is called `firmware.dfu` versus `openmv.dfu`. For release v1.5 and onward the firmware will be called `openmv.dfu`._
 
 # Linux
 
-We don't have an easy DFU update solution for Mac right now. However, any DFU update tool should be able to re-program your OpenMV Cam.
+We don't have an easy Linux GUI solution available for DFU update. If you can't find a Windows computer then you can install our DFU Script below:
 
-Additionally, we have this [DFU Update Script](http://github.com/openmv/openmv/blob/master/usr/pydfu.py) which if you have [libusb installed](https://github.com/openmv/openmv/blob/master/usr/README.md) should be able to update the firmware for you.
+  * See [README](https://github.com/openmv/openmv/blob/master/usr/README.md).
+  * See [PYDFU](http://github.com/openmv/openmv/blob/master/usr/pydfu.py).
 
-If you install the [[Firmware Development]] then you can use the above DFU script in our build system process.
+Alternatively, you can also install our [[Firmware Development]] environment which can do DFU updates.
 
 _Note: For release v1.4 the firmware dfu file is called `firmware.dfu` versus `openmv.dfu`. For release v1.5 and onward the firmware will be called `openmv.dfu`._
 
