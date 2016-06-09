@@ -38,10 +38,10 @@ This should install all the libraries and stuff on your computer. If you get an 
 
 Then log back out and log back in again. You should be ready to go now with the Firmware Development Environment.
 
-If you're interested in submitting code fixes back to us you'll need to fork our repo first and clone your fork so that you can send pull requests. You need to clone these two repos:
+If you're interested in submitting code fixes back to us you'll need to fork our repo first and clone your fork so that you can send pull requests. You need to fork these two repos:
 
     https://github.com/openmv/openmv.git
-    https://github.com/iabdalkader/micropython.git
+    https://github.com/openmv/micropython.git
 
 Please follow this guide [here](https://help.github.com/articles/configuring-a-remote-for-a-fork/) for how to set the upstream repo after doing the fork so you can get our updates and see this [here](https://help.github.com/articles/syncing-a-fork/) for how to merge our updates into your fork. You need to do this for both repos. Anyway, we'll only accept pull requests for a few files at a time. So, make sure that your edits are concise.
 
