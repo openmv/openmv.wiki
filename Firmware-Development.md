@@ -71,7 +71,7 @@ After installing QtCreator open it up and:
 This will make sure these files don't show up in the Git Repo without you having to modify the ``.gitignore`` file in the Repo. Note: We may change our mind on QtCreator files being in the repo in the future so as to make this setup process easier. The above ignores are completely undoable by just removing the ``.gitignore_global`` in your home directory. Anyway, for now, QtCreator is just something I (Kwabena) am using to develop with. You may like it too.
 
 7. Next, click on ``Projects`` in the left hand sidebar. Add ``/src`` to the ``Build directory``.
-8. Then switch over to the Run Tab (top area) and go to the ``Deployment`` area. Add a ``Make`` ``Deployment Step`` and set the ``Make arguments:`` to ``flash``. Note: Click on the Build Tab (top area) to go back to the previous page.
+8. Then switch over to the Run Tab (top area) and go to the ``Deployment`` area. Add a ``Make`` ``Deployment Step`` and set the ``Make arguments:`` to ``flash_image``. Note: Click on the Build Tab (top area) to go back to the previous page.
 9. Now go down to the ``Run configuration`` on the same page. Add a ``Custom Executable`` option. For the executable write ``python``. For the command line arguments write ``%{sourceDir}/usr/openmv-ide.py``. And for the working directory leave it as ``%{builddir}``.
 10. And... that's it, you're all setup now.
 
@@ -86,9 +86,9 @@ Anyway, to end this section - QtCreator is awesome. I love the IDE. You're going
 I hope you read the above section. It automates all this for you using QtCreator. Anyway, if you decided to skip out on all that. Here's how to develop the hard way:
 
 * To make the firmware ``cd`` to the ``openmv/src`` directory in the Repo and type ``make``. This will build the firmware in your terminal.
-* If you need to unbrick your OpenMV Cam disconnect if from the computer, attach a jumper between the BOOT0 pin and the RST pin, then re-attach your OpenMV Cam to your computer. Your OpenMV Cam should come up in DFU (Device Firmware Upgradable) mode. Next, type ``make flash`` and your OpenMV Cam should be reprogrammed. Once that finishes disconnect your OpenMV Cam from your computer and remove the jumper. Then re-attach your OpenMV Cam.
+* If you need to unbrick your OpenMV Cam disconnect if from the computer, attach a jumper between the BOOT0 pin and the RST pin, then re-attach your OpenMV Cam to your computer. Your OpenMV Cam should come up in DFU (Device Firmware Upgradable) mode. Next, type ``make flash_image`` and your OpenMV Cam should be reprogrammed. Once that finishes disconnect your OpenMV Cam from your computer and remove the jumper. Then re-attach your OpenMV Cam.
 * To launch the OpenMV-IDE ``cd`` to the ``openmv/usr`` directory and type ``python openmv-ide.py``. This will launch the OpenMV-IDE.
-* To upgrade your firmware quickly you can use OpenMV-IDE which is (a little bit) faster than ``make flash``. Additionally, you don't have to put your OpenMV Cam into DFU mode to do the firmware upgrade. After you've connected to your board using OpenMV-IDE just click on the up arrow to open the firmware update dialog box and then click the ``OK`` button.
+* To upgrade your firmware quickly you can use OpenMV-IDE which is (a little bit) faster than ``make flash_image``. Additionally, you don't have to put your OpenMV Cam into DFU mode to do the firmware upgrade. After you've connected to your board using OpenMV-IDE just click on the up arrow to open the firmware update dialog box and then click the ``OK`` button.
 
 If you have a difficult time connecting to your OpenMV Cam with OpenMV-IDE and keep getting the ``[Errno 16] Device or resource busy:'/dev/openmvcam'`` error just wait a ten seconds and try again. When you first attach your OpenMV Cam to Linux the IDE can't access it.
 
