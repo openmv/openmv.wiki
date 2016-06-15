@@ -1,20 +1,25 @@
-## Quick Start
-Plug the camera into your computer's USB port. If everything is okay, you should see the **green** LED blinking quickly (indicating the bootloader is running) followed by the **blue** LED blinking in a heartbeat pattern. Occasionally the **red** LED turns on, which means the internal flash filesystem is dirty or being flushed, it's safe to ignore it. If you don't see the **blue** LED heartbeat, [contact us](mailto:openmv@openmv.io) for help.  
-  
-![](https://raw.githubusercontent.com/openmv/openmv/master/imgs/cam_usb.jpeg)
+# Quick Start
+Plug the camera into your computer's USB port. If everything is okay, you should see the **green** LED blinking quickly (indicating the bootloader is running) followed by the **blue** LED blinking in a heartbeat pattern. Occasionally the **red** LED turns on, which means the internal flash filesystem is dirty or being flushed, it's safe to ignore it. If you don't see the **blue** LED heartbeat, [contact us](mailto:openmv@openmv.io) for help.
+ 
+ ![](https://raw.githubusercontent.com/openmv/openmv/master/imgs/cam_usb.jpeg)
 
-## Updating the firmware
+# Getting the OpenMV Software   
+Download the latest stable [release](https://github.com/openmv/openmv/releases/latest).
 
-# Using the built-in CDC bootloader
+# Updating the firmware
+If you need to update the firmware, follow these steps.
+
+## Using the built-in CDC bootloader
 
 To update the firmware using the built-in bootloader follow these steps:
 
 * Plug in the OpenMV Cam to a USB port.
 * Use the IDE built-in bootloader from the Tools menu, to update the firmware.   
 * Upload the main firmware image located in `openmv/firmware/OPENMV2/firmware.bin`
+ 
 ![](https://raw.githubusercontent.com/openmv/openmv/master/imgs/firmware_update.png)
 
-# Using DFU
+## Using DFU
 
 The OpenMV camera can Not be bricked, however, if something goes wrong, you could always upload the bootloader and/or firmware manually by following these steps:
 
@@ -40,9 +45,6 @@ The OpenMV camera can Not be bricked, however, if something goes wrong, you coul
 
 _Note: This only works on Linux using our DFU script. On Windows, ST provides DFU drivers and a GUI util ([DfuSe](http://www.st.com/web/en/catalog/tools/FM147/CL1794/SC961/SS1533/PF257916))._
 
-## Getting the OpenMV Software   
-Download the latest stable [release](https://github.com/openmv/openmv/releases/latest).
-
 For development, clone the repository:   
 `git clone --recursive https://github.com/openmv/openmv.git`
 
@@ -51,5 +53,4 @@ If you already cloned the repo without the --recursive flag, then do this:
 `git submodule update --init --recursive`
 
 ## Next: Examples
-
 Next you'll probably want to try running the script [[Examples]].
