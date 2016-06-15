@@ -3,13 +3,13 @@ Plug the camera into your computer's USB port. If everything is okay, you should
  
  ![](https://raw.githubusercontent.com/openmv/openmv/master/imgs/cam_usb.jpeg)
 
-# Getting the OpenMV Software   
+## Getting the OpenMV Software   
 Download the latest stable [release](https://github.com/openmv/openmv/releases/latest).
 
-# Updating the firmware
+## Updating the firmware
 If you need to update the firmware, follow these steps.
 
-## Using the built-in CDC bootloader
+### Using the built-in CDC bootloader
 
 To update the firmware using the built-in bootloader follow these steps:
 
@@ -19,7 +19,7 @@ To update the firmware using the built-in bootloader follow these steps:
  
 ![](https://raw.githubusercontent.com/openmv/openmv/master/imgs/firmware_update.png)
 
-## Using DFU
+### Using DFU
 
 The OpenMV camera can Not be bricked, however, if something goes wrong, you could always upload the bootloader and/or firmware manually by following these steps:
 
@@ -39,12 +39,13 @@ The OpenMV camera can Not be bricked, however, if something goes wrong, you coul
  * To flash the bootloader and the main firmware images   
  `make flash_dfu`
 
-![](https://raw.githubusercontent.com/openmv/openmv/master/imgs/dfu.png)
-
 * Remove the jumper and reset the board.
+
+![](https://raw.githubusercontent.com/openmv/openmv/master/imgs/dfu.png)
 
 _Note: This only works on Linux using our DFU script. On Windows, ST provides DFU drivers and a GUI util ([DfuSe](http://www.st.com/web/en/catalog/tools/FM147/CL1794/SC961/SS1533/PF257916))._
 
+## Development
 For development, clone the repository:   
 `git clone --recursive https://github.com/openmv/openmv.git`
 
