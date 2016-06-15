@@ -4,27 +4,41 @@ Plug the camera into your computer's USB port. If everything is okay, you should
 ![](https://raw.githubusercontent.com/openmv/openmv/master/imgs/cam_usb.jpeg)
 
 ## Updating the firmware
-To update the firmware using the IDE follow these steps:
+
+# Using the built-in CDC bootloader
+
+To update the firmware using the built-in bootloader follow these steps:
 
 * Plug in the OpenMV Cam to a USB port.
-* Use the IDE built-in bootloader tool to update the firmware.   
-
+* Use the IDE built-in bootloader from the Tools menu, to update the firmware.   
+* Upload the main firmware image located in `openmv/firmware/OPENMV2/firmware.bin`
 ![](https://raw.githubusercontent.com/openmv/openmv/master/imgs/firmware_update.png)
 
-If something goes wrong you could always recover the firmware manually by following these steps:
+# Using DFU
+
+The OpenMV camera can Not be bricked, however, if something goes wrong, you could always upload the bootloader and/or firmware manually by following these steps:
 
 * Connect BOOT to RST (or VOUT) using a jumper.  
  
 ![](https://raw.githubusercontent.com/openmv/openmv/master/imgs/boot_jumper.jpeg)
 
 * Plug in the OpenMV Cam to a USB port.
-* Go to the `openmv/src` directory and type `make flash`    
+* Go to the `openmv/src` directory and use one of the following commands:
+
+ * To upload the bootloader   
+ `make flash_boot`
+
+ * To upload the main firmware image   
+ `make flash_image`
+
+ * To flash the bootloader and the main firmware images   
+ `make flash_dfu`
 
 ![](https://raw.githubusercontent.com/openmv/openmv/master/imgs/dfu.png)
 
 * Remove the jumper and reset the board.
 
-_Note: The IDE's built-in firmware updater does NOT support Windows to avoid any conflicts with other ST devices (like discovery boards). ST provides DFU drivers and a GUI util ([DfuSe](http://www.st.com/web/en/catalog/tools/FM147/CL1794/SC961/SS1533/PF257916))._
+_Note: This only works on Linux using our DFU script. On Windows, ST provides DFU drivers and a GUI util ([DfuSe](http://www.st.com/web/en/catalog/tools/FM147/CL1794/SC961/SS1533/PF257916))._
 
 ## Getting the OpenMV Software   
 Download the latest stable [release](https://github.com/openmv/openmv/releases/latest).
@@ -35,13 +49,6 @@ For development, clone the repository:
 If you already cloned the repo without the --recursive flag, then do this:   
 `rm -rf src/micropython`    
 `git submodule update --init --recursive`
-
-You'll need to install a variety of software before you can get started with OpenMV Cam IDE.
-
-## GTK-based IDE:
-* [[Linux Installation]]
-* [[Windows Installation]]
-* [[MacOS X Installation]]
 
 ## Next: Examples
 
