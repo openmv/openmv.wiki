@@ -1,7 +1,2 @@
-Hi, welcome to the OpenMV Wiki. This wiki is dedicated to OpenMV Cam firmware development. If you're looking for how to use your OpenMV Cam please visit our website's documentation section [here](https://openmv.io/docs/). Also, if you've never used an OpenMV Cam before please read through our documentation first before diving into firmware development.
-
-* [[Firmware Development]]
-
-And... for folks who need to manually update their firmware because it is too old without having to install the firmware development environment.
-
-* [[Using DFU to update your firmware]]
+Welcome to the OpenMV Wiki.
+If you've never used an OpenMV Cam before, you should read [[Getting Started]] first. If you're still having trouble using your OpenMV camera, please contact us using the [forums](https://openmv.io/docs/).
