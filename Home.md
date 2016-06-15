@@ -1,2 +1,2 @@
 Welcome to the OpenMV Wiki.
-If you've never used an OpenMV Cam before, you should read [[Getting Started]] first. If you're still having trouble using your OpenMV camera, please contact us using the [forums](https://openmv.io/docs/).
+If you've never used an OpenMV Cam before, you should read [[Getting Started]] first. If you're still having trouble using your OpenMV camera, please contact us using the [forums](https://openmv.io/docs/) for help.
