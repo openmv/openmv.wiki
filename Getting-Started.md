@@ -1,12 +1,13 @@
 ## Quick Start
-Plug in the camera into your computer's USB. If everything is ok, you should see the LED blinking a blue heartbeat.  If you don't see that, [contact us](mailto:openmv@openmv.io) for help.    
+Plug the camera into your computer's USB port. If everything is okay, you should see the **green** LED blinking quickly (indicating the bootloader is running) followed by the **blue** LED blinking in a heartbeat pattern. Occasionally the **red** LED turns on, which means the internal flash filesystem is dirty or being flushed, it's safe to ignore it. If you don't see the **blue** LED heartbeat, [contact us](mailto:openmv@openmv.io) for help.  
+  
 ![](https://raw.githubusercontent.com/openmv/openmv/master/imgs/cam_usb.jpeg)
 
 ## Updating the firmware
 To update the firmware using the IDE follow these steps:
 
 * Plug in the OpenMV Cam to a USB port.
-* Use the IDE built-in dfu tool to update the firmware.   
+* Use the IDE built-in bootloader tool to update the firmware.   
 
 ![](https://raw.githubusercontent.com/openmv/openmv/master/imgs/firmware_update.png)
 
