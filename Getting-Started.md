@@ -1,10 +1,19 @@
 # Quick Start
-Plug the camera into your computer's USB port. If everything is okay, you should see the **green** LED blinking quickly (indicating the bootloader is running) followed by the **blue** LED blinking in a heartbeat pattern. Occasionally the **red** LED turns on, which means the internal flash filesystem is dirty or being flushed, it's safe to ignore it. If you don't see the **blue** LED heartbeat, [contact us](mailto:openmv@openmv.io) for help.
+Plug the camera into your computer's USB port. If everything is okay, you should see the **green** LED blinking quickly (indicating the bootloader is running) followed by the **blue** LED blinking in a heartbeat pattern.
  
  ![](https://raw.githubusercontent.com/openmv/openmv/master/imgs/cam_usb.jpeg)
 
-## Getting the OpenMV Software   
-Download the latest stable [release](https://github.com/openmv/openmv/releases/latest).
+Occasionally the **red** LED turns on, which means the internal flash filesystem is dirty or being flushed, it's safe to ignore it. If you don't see the **blue** LED heartbeat, [contact us](mailto:openmv@openmv.io) for help.
+
+## Installing and Running the OpenMV IDE   
+* Download the latest stable [release](https://github.com/openmv/openmv/releases/latest), which includes the source code, firmware images and IDE.
+
+* On Linux, install the udev rules file, also included in the release, for example:
+
+ `sudo cp openmv/udev/50-openmv.rules /etc/udev/rules.d/`   
+ `sudo udevadm control --reload-rules`
+
+* On Windows, wait for the camera to show up as a mass storage device, then use the openmv.inf file to update the driver. For more info see [Using pyboard with Windows](http://micropython.org/resources/Micro-Python-Windows-setup.pdf).
 
 ## Updating the firmware
 If you need to update the firmware, follow these steps.
