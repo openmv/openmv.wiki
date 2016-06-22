@@ -1,4 +1,4 @@
-_Note: There's a standalone package attached to the latest [release](https://github.com/iabdalkader/openmv/releases/latest), tested on Windows 7 32/64-bit, Windows 8 64-bit. Use DfuSe to update the firmware image included with the installer located in `C:\ProgramFiles\OpenMV\firmware\openmv.dfu`, the following instructions are for installing from scratch._
+_Note: The following instructions are for running the IDE from scratch. There's a binary package included with the latest [release](https://github.com/iabdalkader/openmv/releases/latest), see [[Getting Started]] for more information._
 
 ## Installing dependencies
 * Download and install Python-2.7 (Note: Check "Add Python.exe to Path")   
@@ -37,14 +37,4 @@ If you get the error message “The third party INF does not contain digital sig
 You should now be able to install the INF file successfully.
 
 ## Running the IDE   
-* Download the latest OpenMV software release   
-    [https://github.com/iabdalkader/openmv/releases/latest](https://github.com/iabdalkader/openmv/releases/latest)
-
-* Right click the ```openmv-ide.py``` file in ```openmv\usr\``` and select ```Open with...``` and then select Python and check the box that tells Windows to always use Python to open this file type. After that you can double-click the ```openmv-ide.py``` file.    
-
-    *You can also run from the command shell (cmd.exe).  Just run ```python openmv-ide.py```*
-
-* Select the correct COM port using the preferences dialog and press the connect button.   
-
-## Next: Examples   
-Next you'll probably want to try running the script [[Examples]].
+See [[Getting Started]] for more information on running the IDE and connecting to OpenMV.
