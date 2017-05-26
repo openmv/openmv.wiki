@@ -20,7 +20,11 @@ Okay, I lied, there's no Mac development environment. Instead you can install Ub
 
 Open a terminal and run the following commands:
 
-    sudo apt-get install gcc-arm-none-eabi
+    sudo apt-get remove gcc-arm-none-eabi
+    sudo apt-get autoremove
+    sudo add-apt-repository ppa:team-gcc-arm-embedded/ppa
+    sudo apt-get update
+    sudo apt-get install gcc-arm-embedded
     sudo apt-get install libc6-i386
     sudo apt-get install python2.7 python-dev python-pip
     sudo apt-get install libusb-1.0-0 libusb-1.0-0-dev
