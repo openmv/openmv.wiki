@@ -94,7 +94,7 @@ _As a note, here's some info about the binary files generated:_
 * bootloader.bin -> Pure binary of the bootloader (no firmware) - intermediate output.
 * bootloader.elf -> Raw ELF file output from compile - intermediate output.
 * bootloader.dfu -> DFU file of the bootloader - not useful.
-* firmware.bin -> Pure binary of the firmware (no bootloader). OpenMV IDE' BIN loader uses this.
+* firmware.bin -> Pure binary of the firmware (no bootloader). OpenMV IDE's BIN loader uses this.
 * firmware.elf -> Raw ELF file output from compile - intermediate output.
 * firmware.dfu -> DFU file of the firmware - not useful.
 * openmv.bin -> Pure binary of the bootloader+firmware - intermediate output.
@@ -102,7 +102,7 @@ _As a note, here's some info about the binary files generated:_
 
 Anyway, to end this section - QtCreator is awesome. I love the IDE. You're going to love the fact that it indexes the whole project and makes it super easy to edit the code. The IDE has a ton of features. I implore you to explore the menus, options, and click on everything to see what the IDE has to offer. Your ability to navigate through the code will be greatly increased with QtCreator.
 
-_If you notice the IDE has a green line under includes this means you need to add the directory that include is starting from to the include path. Micropython always processing includes from the top level source directory which has no files in it so OpenMV IDE usually doesn't automatically add that directory to the search path._
+_If you notice the IDE has a green line under includes this means you need to add the directory that include is starting from to the include path. Micropython always processes includes from the top level source directory which has no files in it so OpenMV IDE usually doesn't automatically add that directory to the search path._
 
 # OpenMV Development
 
