@@ -49,6 +49,10 @@ If you're interested in submitting code fixes back to us you'll need to fork our
     https://github.com/openmv/openmv.git
     https://github.com/openmv/micropython.git
 
+If you are forking and cloning your own micropython repo in /src make sure to checkout the openmv branch:
+
+    git checkout openmv
+
 Please follow this guide [here](https://help.github.com/articles/configuring-a-remote-for-a-fork/) for how to set the upstream repo after doing the fork so you can get our updates and see this [here](https://help.github.com/articles/syncing-a-fork/) for how to merge our updates into your fork. You need to do this for both repos. Anyway, we'll only accept pull requests for a few files at a time. So, make sure that your edits are concise.
 
 # Qt Creator Installation
